@@ -7,3 +7,5 @@ export const RANKS = [[95,'SS','Cosmic entity'],[90,'S','Godlike'],[80,'A','Lege
 export const MAX_ROUNDS = ATTRIBUTES.length;
 export const MAX_SKIPS = 1;
 
+
+export const DIFFICULTY_OFFSETS = Object.freeze({Easy:-6.99,Normal:-2.09,Hard:5.39,Extreme:10.19,Multiversal:-1.9});

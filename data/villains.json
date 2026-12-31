@@ -26,7 +26,23 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#45d68c",
-    "difficulty": "Easy"
+    "difficulty": "Easy",
+    "counters": [
+      {
+        "attribute": "combat",
+        "operator": "gte",
+        "threshold": 75,
+        "modifier": 5,
+        "description": "Expert combat outmaneuvers Hydra tactics"
+      },
+      {
+        "attribute": "intelligence",
+        "operator": "gte",
+        "threshold": 75,
+        "modifier": 3,
+        "description": "Strategy disrupts his plans"
+      }
+    ]
   },
   {
     "id": "killmonger",
@@ -55,7 +71,23 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#5498ff",
-    "difficulty": "Normal"
+    "difficulty": "Normal",
+    "counters": [
+      {
+        "attribute": "speed",
+        "operator": "gte",
+        "threshold": 80,
+        "modifier": 5,
+        "description": "Superior speed evades the Golden Jaguar"
+      },
+      {
+        "attribute": "technology",
+        "operator": "lte",
+        "threshold": 30,
+        "modifier": -4,
+        "description": "Limited tech struggles against vibranium"
+      }
+    ]
   },
   {
     "id": "ultron",
@@ -84,7 +116,23 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#ac73ff",
-    "difficulty": "Hard"
+    "difficulty": "Hard",
+    "counters": [
+      {
+        "attribute": "technology",
+        "operator": "gte",
+        "threshold": 85,
+        "modifier": 5,
+        "description": "Advanced technology counters robotics"
+      },
+      {
+        "attribute": "intelligence",
+        "operator": "gte",
+        "threshold": 85,
+        "modifier": 4,
+        "description": "Tactical intelligence exploits machine weaknesses"
+      }
+    ]
   },
   {
     "id": "hela",
@@ -113,7 +161,23 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#e6b956",
-    "difficulty": "Extreme"
+    "difficulty": "Extreme",
+    "counters": [
+      {
+        "attribute": "magic",
+        "operator": "gte",
+        "threshold": 80,
+        "modifier": 6,
+        "description": "High magic contests Hela’s supernatural power"
+      },
+      {
+        "attribute": "power",
+        "operator": "lte",
+        "threshold": 60,
+        "modifier": -5,
+        "description": "Low power cannot withstand her onslaught"
+      }
+    ]
   },
   {
     "id": "dormammu",
@@ -142,6 +206,29 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#fe82b9",
-    "difficulty": "Multiversal"
+    "difficulty": "Multiversal",
+    "counters": [
+      {
+        "attribute": "magic",
+        "operator": "gte",
+        "threshold": 85,
+        "modifier": 6,
+        "description": "Mystic expertise contests dimensional power"
+      },
+      {
+        "attribute": "intelligence",
+        "operator": "gte",
+        "threshold": 85,
+        "modifier": 4,
+        "description": "Clever strategy can overcome raw power"
+      },
+      {
+        "attribute": "magic",
+        "operator": "lte",
+        "threshold": 20,
+        "modifier": -5,
+        "description": "Lack of magic leaves a dimensional weakness"
+      }
+    ]
   }
 ]
