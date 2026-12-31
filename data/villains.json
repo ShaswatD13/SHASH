@@ -1,0 +1,147 @@
+[
+  {
+    "id": "red-skull",
+    "characterId": "red-skull",
+    "name": "Red Skull",
+    "version": "Hydra commander",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Uncommon",
+    "description": "Enhanced strength · Tactical command.",
+    "stats": {
+      "strength": 63,
+      "speed": 47,
+      "magic": 0,
+      "combat": 71,
+      "technology": 59,
+      "intelligence": 73,
+      "power": 50
+    },
+    "abilities": [
+      "Enhanced strength",
+      "Tactical command"
+    ],
+    "evidence": {
+      "title": "Captain America: The First Avenger",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "killmonger",
+    "characterId": "killmonger",
+    "name": "Killmonger",
+    "version": "Golden Jaguar",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Vibranium armor · Elite combat.",
+    "stats": {
+      "strength": 68,
+      "speed": 59,
+      "magic": 0,
+      "combat": 91,
+      "technology": 80,
+      "intelligence": 79,
+      "power": 58
+    },
+    "abilities": [
+      "Vibranium armor",
+      "Elite combat"
+    ],
+    "evidence": {
+      "title": "Black Panther",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff",
+    "difficulty": "Normal"
+  },
+  {
+    "id": "ultron",
+    "characterId": "ultron",
+    "name": "Ultron",
+    "version": "Prime",
+    "universe": "MCU",
+    "category": "Synthetic",
+    "rarity": "Epic",
+    "description": "Advanced robotics · Energy projection.",
+    "stats": {
+      "strength": 87,
+      "speed": 69,
+      "magic": 0,
+      "combat": 76,
+      "technology": 96,
+      "intelligence": 94,
+      "power": 88
+    },
+    "abilities": [
+      "Advanced robotics",
+      "Energy projection"
+    ],
+    "evidence": {
+      "title": "Avengers: Age of Ultron",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "hela",
+    "characterId": "hela",
+    "name": "Hela",
+    "version": "Goddess of Death",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Legendary",
+    "description": "Necroswords · Asgardian might.",
+    "stats": {
+      "strength": 96,
+      "speed": 72,
+      "magic": 91,
+      "combat": 95,
+      "technology": 14,
+      "intelligence": 78,
+      "power": 98
+    },
+    "abilities": [
+      "Necroswords",
+      "Asgardian might"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956",
+    "difficulty": "Extreme"
+  },
+  {
+    "id": "dormammu",
+    "characterId": "dormammu",
+    "name": "Dormammu",
+    "version": "Dark Dimension",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Dimensional power · Immense energy.",
+    "stats": {
+      "strength": 95,
+      "speed": 80,
+      "magic": 100,
+      "combat": 65,
+      "technology": 0,
+      "intelligence": 88,
+      "power": 100
+    },
+    "abilities": [
+      "Dimensional power",
+      "Immense energy"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9",
+    "difficulty": "Multiversal"
+  }
+]

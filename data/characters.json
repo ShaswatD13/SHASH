@@ -1,0 +1,842 @@
+[
+  {
+    "id": "hawkeye",
+    "characterId": "hawkeye",
+    "name": "Hawkeye",
+    "version": "Avengers",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Precision archery · Bow and trick arrows.",
+    "stats": {
+      "strength": 22,
+      "speed": 23,
+      "magic": 0,
+      "combat": 75,
+      "technology": 45,
+      "intelligence": 60,
+      "power": 12
+    },
+    "abilities": [
+      "Precision archery",
+      "Bow and trick arrows"
+    ],
+    "evidence": {
+      "title": "The Avengers",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "black-widow",
+    "characterId": "black-widow",
+    "name": "Black Widow",
+    "version": "Avengers",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Espionage · Close-quarters combat.",
+    "stats": {
+      "strength": 22,
+      "speed": 25,
+      "magic": 0,
+      "combat": 82,
+      "technology": 48,
+      "intelligence": 68,
+      "power": 12
+    },
+    "abilities": [
+      "Espionage",
+      "Close-quarters combat"
+    ],
+    "evidence": {
+      "title": "Black Widow",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "falcon",
+    "characterId": "falcon",
+    "name": "Falcon",
+    "version": "The Falcon",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Wing suit · Aerial combat.",
+    "stats": {
+      "strength": 25,
+      "speed": 55,
+      "magic": 0,
+      "combat": 64,
+      "technology": 74,
+      "intelligence": 55,
+      "power": 35
+    },
+    "abilities": [
+      "Wing suit",
+      "Aerial combat"
+    ],
+    "evidence": {
+      "title": "Captain America: Civil War",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "shuri",
+    "characterId": "shuri",
+    "name": "Shuri",
+    "version": "Wakanda",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Vibranium engineering · Scientific research.",
+    "stats": {
+      "strength": 19,
+      "speed": 22,
+      "magic": 0,
+      "combat": 35,
+      "technology": 91,
+      "intelligence": 94,
+      "power": 14
+    },
+    "abilities": [
+      "Vibranium engineering",
+      "Scientific research"
+    ],
+    "evidence": {
+      "title": "Black Panther",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "nick-fury",
+    "characterId": "nick-fury",
+    "name": "Nick Fury",
+    "version": "S.H.I.E.L.D.",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Strategic leadership · Espionage.",
+    "stats": {
+      "strength": 23,
+      "speed": 20,
+      "magic": 0,
+      "combat": 58,
+      "technology": 40,
+      "intelligence": 80,
+      "power": 10
+    },
+    "abilities": [
+      "Strategic leadership",
+      "Espionage"
+    ],
+    "evidence": {
+      "title": "The Avengers",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "maria-hill",
+    "characterId": "maria-hill",
+    "name": "Maria Hill",
+    "version": "S.H.I.E.L.D.",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Operations planning · Firearms.",
+    "stats": {
+      "strength": 20,
+      "speed": 22,
+      "magic": 0,
+      "combat": 60,
+      "technology": 37,
+      "intelligence": 70,
+      "power": 10
+    },
+    "abilities": [
+      "Operations planning",
+      "Firearms"
+    ],
+    "evidence": {
+      "title": "The Avengers",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "okoye",
+    "characterId": "okoye",
+    "name": "Okoye",
+    "version": "Dora Milaje",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Spear mastery · Elite combat.",
+    "stats": {
+      "strength": 29,
+      "speed": 31,
+      "magic": 0,
+      "combat": 87,
+      "technology": 56,
+      "intelligence": 56,
+      "power": 16
+    },
+    "abilities": [
+      "Spear mastery",
+      "Elite combat"
+    ],
+    "evidence": {
+      "title": "Black Panther",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "m-baku",
+    "characterId": "m-baku",
+    "name": "M'Baku",
+    "version": "Jabari",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Staff combat · Leadership.",
+    "stats": {
+      "strength": 44,
+      "speed": 31,
+      "magic": 0,
+      "combat": 77,
+      "technology": 21,
+      "intelligence": 59,
+      "power": 15
+    },
+    "abilities": [
+      "Staff combat",
+      "Leadership"
+    ],
+    "evidence": {
+      "title": "Black Panther",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "yelena-belova",
+    "characterId": "yelena-belova",
+    "name": "Yelena Belova",
+    "version": "Black Widow",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Covert operations · Martial arts.",
+    "stats": {
+      "strength": 24,
+      "speed": 28,
+      "magic": 0,
+      "combat": 84,
+      "technology": 46,
+      "intelligence": 60,
+      "power": 13
+    },
+    "abilities": [
+      "Covert operations",
+      "Martial arts"
+    ],
+    "evidence": {
+      "title": "Black Widow",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "kate-bishop",
+    "characterId": "kate-bishop",
+    "name": "Kate Bishop",
+    "version": "Hawkeye",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Archery · Agility.",
+    "stats": {
+      "strength": 20,
+      "speed": 26,
+      "magic": 0,
+      "combat": 61,
+      "technology": 42,
+      "intelligence": 53,
+      "power": 11
+    },
+    "abilities": [
+      "Archery",
+      "Agility"
+    ],
+    "evidence": {
+      "title": "Hawkeye",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "bucky-barnes",
+    "characterId": "bucky-barnes",
+    "name": "Bucky Barnes",
+    "version": "Winter Soldier",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Super-soldier conditioning · Cybernetic arm.",
+    "stats": {
+      "strength": 64,
+      "speed": 52,
+      "magic": 0,
+      "combat": 88,
+      "technology": 63,
+      "intelligence": 58,
+      "power": 43
+    },
+    "abilities": [
+      "Super-soldier conditioning",
+      "Cybernetic arm"
+    ],
+    "evidence": {
+      "title": "Captain America: The Winter Soldier",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "captain-america",
+    "characterId": "captain-america",
+    "name": "Captain America",
+    "version": "Steve Rogers",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Super-soldier strength · Shield combat.",
+    "stats": {
+      "strength": 66,
+      "speed": 56,
+      "magic": 0,
+      "combat": 91,
+      "technology": 45,
+      "intelligence": 68,
+      "power": 42
+    },
+    "abilities": [
+      "Super-soldier strength",
+      "Shield combat"
+    ],
+    "evidence": {
+      "title": "Captain America: The Winter Soldier",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "black-panther",
+    "characterId": "black-panther",
+    "name": "Black Panther",
+    "version": "T'Challa",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Heart-shaped herb · Vibranium suit.",
+    "stats": {
+      "strength": 65,
+      "speed": 61,
+      "magic": 0,
+      "combat": 89,
+      "technology": 79,
+      "intelligence": 73,
+      "power": 52
+    },
+    "abilities": [
+      "Heart-shaped herb",
+      "Vibranium suit"
+    ],
+    "evidence": {
+      "title": "Black Panther",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "spider-man",
+    "characterId": "spider-man",
+    "name": "Spider-Man",
+    "version": "Peter Parker",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Wall-crawling · Spider-sense.",
+    "stats": {
+      "strength": 79,
+      "speed": 76,
+      "magic": 0,
+      "combat": 64,
+      "technology": 66,
+      "intelligence": 82,
+      "power": 64
+    },
+    "abilities": [
+      "Wall-crawling",
+      "Spider-sense"
+    ],
+    "evidence": {
+      "title": "Spider-Man: Homecoming",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ant-man",
+    "characterId": "ant-man",
+    "name": "Ant-Man",
+    "version": "Scott Lang",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Size manipulation · Pym technology.",
+    "stats": {
+      "strength": 52,
+      "speed": 45,
+      "magic": 0,
+      "combat": 54,
+      "technology": 87,
+      "intelligence": 66,
+      "power": 76
+    },
+    "abilities": [
+      "Size manipulation",
+      "Pym technology"
+    ],
+    "evidence": {
+      "title": "Ant-Man",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "wasp",
+    "characterId": "wasp",
+    "name": "Wasp",
+    "version": "Hope van Dyne",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Flight · Size manipulation.",
+    "stats": {
+      "strength": 40,
+      "speed": 68,
+      "magic": 0,
+      "combat": 77,
+      "technology": 87,
+      "intelligence": 74,
+      "power": 70
+    },
+    "abilities": [
+      "Flight",
+      "Size manipulation"
+    ],
+    "evidence": {
+      "title": "Ant-Man and the Wasp",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "rocket",
+    "characterId": "rocket",
+    "name": "Rocket",
+    "version": "Guardians",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Engineering · Tactical weaponry.",
+    "stats": {
+      "strength": 27,
+      "speed": 40,
+      "magic": 0,
+      "combat": 60,
+      "technology": 91,
+      "intelligence": 89,
+      "power": 57
+    },
+    "abilities": [
+      "Engineering",
+      "Tactical weaponry"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "gamora",
+    "characterId": "gamora",
+    "name": "Gamora",
+    "version": "Guardians",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Sword combat · Enhanced strength.",
+    "stats": {
+      "strength": 64,
+      "speed": 52,
+      "magic": 0,
+      "combat": 90,
+      "technology": 48,
+      "intelligence": 62,
+      "power": 44
+    },
+    "abilities": [
+      "Sword combat",
+      "Enhanced strength"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "drax",
+    "characterId": "drax",
+    "name": "Drax",
+    "version": "Guardians",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Enhanced durability · Physical combat.",
+    "stats": {
+      "strength": 79,
+      "speed": 37,
+      "magic": 0,
+      "combat": 77,
+      "technology": 18,
+      "intelligence": 35,
+      "power": 54
+    },
+    "abilities": [
+      "Enhanced durability",
+      "Physical combat"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "groot",
+    "characterId": "groot",
+    "name": "Groot",
+    "version": "Guardians",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Regeneration · Plant growth.",
+    "stats": {
+      "strength": 83,
+      "speed": 35,
+      "magic": 0,
+      "combat": 64,
+      "technology": 12,
+      "intelligence": 36,
+      "power": 81
+    },
+    "abilities": [
+      "Regeneration",
+      "Plant growth"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "iron-man",
+    "characterId": "iron-man",
+    "name": "Iron Man",
+    "version": "Mark 50",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Epic",
+    "description": "Nanotech armor · Repulsors.",
+    "stats": {
+      "strength": 78,
+      "speed": 82,
+      "magic": 0,
+      "combat": 76,
+      "technology": 97,
+      "intelligence": 96,
+      "power": 88
+    },
+    "abilities": [
+      "Nanotech armor",
+      "Repulsors"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "shang-chi",
+    "characterId": "shang-chi",
+    "name": "Shang-Chi",
+    "version": "Ten Rings",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Ten Rings · Martial arts.",
+    "stats": {
+      "strength": 70,
+      "speed": 65,
+      "magic": 16,
+      "combat": 96,
+      "technology": 18,
+      "intelligence": 59,
+      "power": 87
+    },
+    "abilities": [
+      "Ten Rings",
+      "Martial arts"
+    ],
+    "evidence": {
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "loki",
+    "characterId": "loki",
+    "name": "Loki",
+    "version": "Asgardian",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Illusions · Shape shifting.",
+    "stats": {
+      "strength": 65,
+      "speed": 55,
+      "magic": 84,
+      "combat": 73,
+      "technology": 35,
+      "intelligence": 82,
+      "power": 80
+    },
+    "abilities": [
+      "Illusions",
+      "Shape shifting"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "wong",
+    "characterId": "wong",
+    "name": "Wong",
+    "version": "Sorcerer Supreme",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Portal magic · Mystic shields.",
+    "stats": {
+      "strength": 23,
+      "speed": 33,
+      "magic": 89,
+      "combat": 73,
+      "technology": 12,
+      "intelligence": 83,
+      "power": 83
+    },
+    "abilities": [
+      "Portal magic",
+      "Mystic shields"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "vision",
+    "characterId": "vision",
+    "name": "Vision",
+    "version": "Avenger",
+    "universe": "MCU",
+    "category": "Synthetic",
+    "rarity": "Legendary",
+    "description": "Density control · Mind Stone beam.",
+    "stats": {
+      "strength": 90,
+      "speed": 85,
+      "magic": 0,
+      "combat": 74,
+      "technology": 89,
+      "intelligence": 90,
+      "power": 93
+    },
+    "abilities": [
+      "Density control",
+      "Mind Stone beam"
+    ],
+    "evidence": {
+      "title": "Avengers: Age of Ultron",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "hulk",
+    "characterId": "hulk",
+    "name": "Hulk",
+    "version": "Bruce Banner",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Legendary",
+    "description": "Gamma strength · Durability.",
+    "stats": {
+      "strength": 96,
+      "speed": 70,
+      "magic": 0,
+      "combat": 71,
+      "technology": 35,
+      "intelligence": 91,
+      "power": 95
+    },
+    "abilities": [
+      "Gamma strength",
+      "Durability"
+    ],
+    "evidence": {
+      "title": "The Avengers",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "thor",
+    "characterId": "thor",
+    "name": "Thor",
+    "version": "Stormbreaker",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Legendary",
+    "description": "Lightning · Stormbreaker.",
+    "stats": {
+      "strength": 97,
+      "speed": 85,
+      "magic": 32,
+      "combat": 92,
+      "technology": 20,
+      "intelligence": 63,
+      "power": 98
+    },
+    "abilities": [
+      "Lightning",
+      "Stormbreaker"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "doctor-strange",
+    "characterId": "doctor-strange",
+    "name": "Doctor Strange",
+    "version": "Master of the Mystic Arts",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Mystic arts · Dimensional travel.",
+    "stats": {
+      "strength": 23,
+      "speed": 40,
+      "magic": 96,
+      "combat": 69,
+      "technology": 12,
+      "intelligence": 92,
+      "power": 95
+    },
+    "abilities": [
+      "Mystic arts",
+      "Dimensional travel"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "scarlet-witch",
+    "characterId": "scarlet-witch",
+    "name": "Scarlet Witch",
+    "version": "Wanda Maximoff",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Mythic",
+    "description": "Chaos magic · Reality manipulation.",
+    "stats": {
+      "strength": 22,
+      "speed": 48,
+      "magic": 100,
+      "combat": 55,
+      "technology": 8,
+      "intelligence": 77,
+      "power": 100
+    },
+    "abilities": [
+      "Chaos magic",
+      "Reality manipulation"
+    ],
+    "evidence": {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "captain-marvel",
+    "characterId": "captain-marvel",
+    "name": "Captain Marvel",
+    "version": "Carol Danvers",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Energy absorption · Cosmic flight.",
+    "stats": {
+      "strength": 95,
+      "speed": 98,
+      "magic": 0,
+      "combat": 84,
+      "technology": 44,
+      "intelligence": 65,
+      "power": 98
+    },
+    "abilities": [
+      "Energy absorption",
+      "Cosmic flight"
+    ],
+    "evidence": {
+      "title": "Captain Marvel",
+      "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  }
+]
