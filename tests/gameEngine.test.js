@@ -8,3 +8,8 @@ test('rarity weights redistribute if tiers exhausted',()=>{const rare=characters
 test('shared characterId excludes variants',()=>{const c=characters[0];const variant={...c,id:c.id+'-variant'};const pool=[c,variant,characters[1]];assert.equal(weightedRoll(pool,new Set([c.characterId]),()=>0).characterId,characters[1].characterId)});
 test('invalid dataset rejected',()=>{assert.throws(()=>validateData([{...characters[0],stats:{}}],villains));assert.throws(()=>validateData(characters,[]))});
 
+test('roll history records chosen and skipped identities and resets on replay',()=>{
+ const g=new Game(characters,villains,()=>0);g.start('Easy');g.reveal();g.skip();
+ for(const a of ATTRIBUTES){g.reveal();g.pick(a);}
+ assert.equal(g.rollHistory.length,8);assert.equal(g.rollHistory[0].choice,'skip');assert.deepEqual(g.rollHistory.slice(1).map(r=>r.choice),ATTRIBUTES);assert.equal(new Set(g.rollHistory.map(r=>r.character.characterId)).size,8);g.start('Hard');assert.equal(g.rollHistory.length,0);
+});

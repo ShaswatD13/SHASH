@@ -18,3 +18,5 @@ Exact reachable maximum (dynamic programming over distinct character identities 
 Offsets compensate for differing boss ratings and counters; their individual signs need not be ordered because their combined effect yields the desired difficulty curve. Probabilities are clamped to 5–95%; actual results are one random draw, not dependent on display rounding.
 
 The raw report contains per-rank distributions and skip rates, expected versus sampled win rates, and the maximum-score assignment. Rebalance after milestone 4 adds characters.
+
+Balance figures use an informed automated player with access to ratings, not measured human play under the blind-draft UI. Human win rates can differ.

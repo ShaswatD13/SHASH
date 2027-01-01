@@ -11,7 +11,7 @@ npm start
 Open http://127.0.0.1:4173 in Chrome. Serve the folder over HTTP; JS modules and JSON won't reliably work via file://.
 
 ## Play
-Choose one of five difficulties. A villain is selected for that tier. On each of seven rounds, select one unlocked stat from a weighted random character. Once per game, skip a roll. A character (including variants of the same person) cannot repeat; the boss is also excluded. Full build gives a weighted base rating, synergy bonus and rank. The encounter screen shows your exact estimated win probability, opponent and counter conditions; Fight resolves it with one random draw.
+Choose one of five difficulties. A villain is selected for that tier. On each of seven rounds, select one unlocked stat from a weighted random character. Once per game, skip a roll. A character (including variants of the same person) cannot repeat; the boss is also excluded. Draft mode hides stat values, rarity, ability hints, selected values and boss rating/counters until all seven picks are locked. The final reveal shows the complete build, each selected or skipped character, and boss details. The encyclopedia remains a separate menu reference. Full build gives a weighted base rating, synergy bonus and rank. The encounter screen shows your exact estimated win probability, opponent and counter conditions; Fight resolves it with one random draw.
 
 ## Scope and assumptions
 - Milestone 1: 30 heroes/characters, five villains, weighted rarity, one skip, no duplicates, seven distinct attributes, deterministic rating/ranking and responsive interface.
