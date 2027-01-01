@@ -18,7 +18,7 @@ Choose one of five difficulties. A villain is selected for that tier. On each of
 - Milestone 2 complete: synergy bonuses, capped counters, logistic win probabilities, battle breakdown, reproducible simulation.
 - Milestone 3 complete: searchable encyclopedia (155 records including villains), filters/sorting/comparison, radar chart, history/top 10, settings, copy/share/PNG result, sound effects and motion settings. Milestone 4 complete locally: 150 draftable identities in four batches and recalibrated win probabilities. See [roster review](docs/roster-review.md).
 - Every rating is an unofficial, unverified gameplay estimate; evidence titles identify the depicted abilities, not official scores. Difficulty selects the corresponding boss and a calibrated adjustment to the battle edge. Both player and boss use the same rating and synergy rules.
-- Game title in js/config.js; the UI uses matching SHASH branding. Original geometric placeholder portraits (CSS); system fonts only, no distributed font files or third-party images. Short original synthesized UI effects (no soundtrack or samples), muted by default. See [asset manifest](docs/assets.md).
+- Game title in js/config.js; the UI uses matching SHASH branding. 155 original stylized vector character portraits (SVG), generated from local design definitions; system fonts only, no distributed font files or third-party images. Short original synthesized UI effects (no soundtrack or samples), muted by default. See [asset manifest](docs/assets.md).
 - GitHub Pages-compatible static structure. The manually triggered workflow builds and publishes only the static site. No automatic deployment upon push. This project is not affiliated with Marvel or Disney.
 
 
@@ -35,4 +35,4 @@ Completed battles are stored on this browser only (aggregate counts, latest 50 a
 4. Under Actions, choose **Publish approved GitHub Pages release**, choose main, and run it manually. The workflow has no push trigger.
 5. Verify the deployment URL shown by the completed workflow and play a full draft. See [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-The public game artifact contains only the HTML, styles, app scripts, and public character JSON. No personal saves or secret data are included. This repository has no server and does not prevent an advanced player from inspecting locally distributed ratings; blind drafting is a UI/gameplay convention.
+The public game artifact contains only the HTML, styles, app scripts, public character JSON and original illustration assets. No personal saves or secret data are included. This repository has no server and does not prevent an advanced player from inspecting locally distributed ratings; blind drafting is a UI/gameplay convention.

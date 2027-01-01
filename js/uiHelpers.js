@@ -1,8 +1,8 @@
 import {ATTRIBUTES} from './config.js';
 export const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const capitalize=s=>s[0].toUpperCase()+s.slice(1);
-const initials=name=>name.split(/\s+/).map(n=>n[0]).slice(0,2).join('');
-export const portrait=c=>`<div class="portrait rarity-${esc(c.rarity.toLowerCase())}" style="--accent:${/^#[a-fA-F0-9]{6}$/.test(c.themeColor)?c.themeColor:'#aab4c6'}" aria-label="${esc(c.name)} placeholder portrait" role="img"><span class="monogram" aria-hidden="true">${esc(initials(c.name))}</span></div>`;
+// Illustrations are bundled with the game; never fetched from third-party hosts.
+export const portrait=(c,{lazy=false}={})=>`<div class="portrait illustrated"><img src="assets/portraits/${encodeURIComponent(c.id)}.svg" alt="${esc(c.name)} illustrated portrait" width="240" height="180"${lazy?' loading="lazy"':''} decoding="async"></div>`;
 export const badge=c=>`<span class="badge rarity-${esc(c.rarity.toLowerCase())}" style="--accent:${/^#[a-fA-F0-9]{6}$/.test(c.themeColor)?c.themeColor:'#aab4c6'}">${esc(c.rarity)}</span>`;
 export const pageHeader=(eyebrow,title)=>`<div class="stage-head"><div><p class="eyebrow">${esc(eyebrow)}</p><h1>${esc(title)}</h1></div><button class="secondary" id="menu">Main menu</button></div>`;
 export function radar(stats){
