@@ -1,4 +1,4 @@
-export const TITLE = 'Multiverse Draft';
+export const TITLE = 'SHASH';
 export const ATTRIBUTES = ['strength','speed','magic','combat','technology','intelligence','power'];
 export const WEIGHTS = [0.15,0.10,0.15,0.15,0.10,0.10,0.25];
 export const RARITIES = Object.freeze({Common:35,Uncommon:25,Rare:20,Epic:12,Legendary:6,Mythic:2});

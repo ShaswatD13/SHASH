@@ -1,4 +1,4 @@
-# Multiverse Draft (working title)
+# SHASH
 An unofficial MCU-themed browser game. Milestone 4 includes 150 draftable MCU characters, five villains, the complete interface, blind drafting, boss battles, encyclopedia and local saving.
 
 ## Run locally
@@ -18,7 +18,7 @@ Choose one of five difficulties. A villain is selected for that tier. On each of
 - Milestone 2 complete: synergy bonuses, capped counters, logistic win probabilities, battle breakdown, reproducible simulation.
 - Milestone 3 complete: searchable encyclopedia (155 records including villains), filters/sorting/comparison, radar chart, history/top 10, settings, copy/share/PNG result, sound effects and motion settings. Milestone 4 complete locally: 150 draftable identities in four batches and recalibrated win probabilities. See [roster review](docs/roster-review.md).
 - Every rating is an unofficial, unverified gameplay estimate; evidence titles identify the depicted abilities, not official scores. Difficulty selects the corresponding boss and a calibrated adjustment to the battle edge. Both player and boss use the same rating and synergy rules.
-- Temporary title in js/config.js; UI uses a matching temporary visual wordmark. Original geometric placeholder portraits (CSS); system fonts only, no distributed font files or third-party images. Short original synthesized UI effects (no soundtrack or samples), muted by default. See [asset manifest](docs/assets.md).
+- Game title in js/config.js; the UI uses matching SHASH branding. Original geometric placeholder portraits (CSS); system fonts only, no distributed font files or third-party images. Short original synthesized UI effects (no soundtrack or samples), muted by default. See [asset manifest](docs/assets.md).
 - GitHub Pages-compatible static structure. The manually triggered workflow builds and publishes only the static site. No automatic deployment upon push. This project is not affiliated with Marvel or Disney.
 
 
