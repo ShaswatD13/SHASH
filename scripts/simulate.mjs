@@ -14,7 +14,10 @@ const weight=a=>WEIGHTS[ATTRIBUTES.indexOf(a)];
 function decide(g,strategy,random){
  const open=ATTRIBUTES.filter(a=>!Object.hasOwn(g.picks,a));
  if(strategy==='random')return open[Math.floor(random()*open.length)];
- const score=a=>strategy==='greedy'?g.current.stats[a]*weight(a):(g.current.stats[a]-averages[a])*weight(a);
+ // A knowledgeable blind-draft player estimates each ability coarsely from prior character knowledge.
+ // This synthetic estimate adds bounded error before rounding, never exposing the game's exact values.
+ const estimates=Object.fromEntries(open.map(a=>[a,strategy==='knowledge'?Math.round(Math.max(0,Math.min(100,g.current.stats[a]+(random()-.5)*24))/10)*10:g.current.stats[a]]));
+ const score=a=>strategy==='greedy'?estimates[a]*weight(a):(estimates[a]-(strategy==='knowledge'?Math.round(averages[a]/10)*10:averages[a]))*weight(a);
  const best=open.reduce((b,a)=>score(a)>score(b)?a:b);
  // Skip a weak opportunity in either strategy, but always preserve the last roll if useful.
  if(g.skips && (strategy==='greedy'?score(best)<5:score(best)<0))return 'skip';
@@ -55,10 +58,10 @@ function exactMaximum(){
 }
 const n=10000;
 if(process.argv.includes('--calibrate')){
- const offsets=Object.fromEntries(DIFFICULTIES.map((d,i)=>[d,fit(games(d,'strategic',n,20270101).edges,targets[i])]));
+ const offsets=Object.fromEntries(DIFFICULTIES.map((d,i)=>[d,fit(games(d,'knowledge',n,20270101).edges,targets[i])]));
  console.log(JSON.stringify(offsets));process.exit(0);
 }
-const report={gamesPerDifficultyPerStrategy:n,calibration:'Strategic player; seed 20270101. Independent evaluation seed 20270301.',offsets:DIFFICULTY_OFFSETS,targets:Object.fromEntries(DIFFICULTIES.map((d,i)=>[d,targets[i]])),strategies:{},exactMaximum:exactMaximum()};
-for(const strategy of ['strategic','greedy','random'])report.strategies[strategy]=Object.fromEntries(DIFFICULTIES.map(d=>{const {edges,...result}=games(d,strategy,n,20270301,DIFFICULTY_OFFSETS[d]);return[d,result]}));
+const report={rosterSize:pool.length,gamesPerDifficultyPerStrategy:n,calibration:'Knowledge-estimate strategy (rounded ratings with bounded noise); seed 20270101. Independent evaluation seed 20270301.',offsets:DIFFICULTY_OFFSETS,targets:Object.fromEntries(DIFFICULTIES.map((d,i)=>[d,targets[i]])),strategies:{},exactMaximum:exactMaximum()};
+for(const strategy of ['knowledge','strategic','greedy','random'])report.strategies[strategy]=Object.fromEntries(DIFFICULTIES.map(d=>{const {edges,...result}=games(d,strategy,n,20270301,DIFFICULTY_OFFSETS[d]);return[d,result]}));
 console.log(JSON.stringify(report,null,2));
 

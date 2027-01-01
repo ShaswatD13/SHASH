@@ -23,3 +23,65 @@
  .grid>.panel.boss>.portrait{grid-column:1;grid-row:2/span 3;aspect-ratio:1}
  .grid>.panel.boss>h3,.grid>.panel.boss>.sub,.grid>.panel.boss>.blind-note{grid-column:2;margin:0 0 8px}
 }
+
+/* Compact blind-draft workspace: keep essential actions in the first viewport. */
+body:has(main>.grid) .top{padding-block:12px}
+body:has(main>.grid) .mark{width:38px;height:38px;font-size:19px}
+main:has(>.grid){padding-block:18px}
+main:has(>.grid)>.stage-head{margin-bottom:12px}
+main:has(>.grid)>.stage-head h1{font-size:clamp(24px,3.4vw,32px);margin:2px 0}
+main:has(>.grid)>.stage-head .eyebrow{margin-bottom:5px}
+main:has(>.grid) .track{margin-top:7px}
+.grid>.panel{padding:16px}
+.grid>.panel>.eyebrow{margin-bottom:9px}
+.grid>.panel .portrait{aspect-ratio:auto;height:120px;min-height:0}
+.grid>.panel .portrait::before{width:110px}
+.grid>.panel .portrait::after{width:80px}
+.grid>.panel .monogram{font-size:46px}
+.grid>.panel h2,.grid>.panel h3{font-size:21px;line-height:1.2;margin:9px 0 3px}
+.grid>.panel .sub{margin-bottom:6px}
+.grid .blind-note{font-size:12px;line-height:1.4;padding:7px 9px;margin:8px 0}
+.grid .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}
+.grid .stat-grid .stat{min-height:40px;padding:8px;gap:4px;align-items:center}
+.grid .stat-grid .stat:last-child{grid-column:1/-1}
+.grid .stat-grid .stat strong{font-size:12px}
+.grid .stat-grid .hidden-stat{font-size:10px}
+.grid>.panel:nth-child(2)>.controls{padding-top:10px}
+.grid #skip{padding:9px 12px;font-size:13px}
+.grid .build .slot{padding:8px 0}
+.grid .build .slot strong{font-size:12px}
+.grid .build .slot small{margin-top:2px;font-size:11px}
+.grid .build .slot b{font-size:12px}
+.grid .rolling{min-height:300px}
+.grid .roulette-rings{width:72px;height:72px;margin-bottom:12px}
+.grid .rolling strong{font-size:28px;min-height:34px}
+@media(max-width:900px){
+ .grid{gap:12px}
+ .grid>.panel:nth-child(2)>.controls{margin-top:9px!important;padding-top:0}
+ .grid>.panel.boss .portrait{height:auto;aspect-ratio:1}
+ .grid>.panel .character-reveal .portrait{height:104px}
+ .grid>.panel .stat-grid .stat{min-height:44px}
+ .grid>.panel.build .slots{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ .grid>.panel.build .slot{gap:4px}
+ .grid>.panel.build .slot b{font-size:10px}
+}
+@media(max-width:590px){
+ .grid>.panel{padding:12px}
+ .grid>.panel.boss{grid-template-columns:70px minmax(0,1fr);column-gap:12px}
+ .grid>.panel.boss .portrait::before{width:56px}
+ .grid>.panel.boss .portrait::after{width:42px}
+ .grid>.panel.boss .monogram{font-size:29px}
+ .grid>.panel.boss .blind-note{grid-column:2;grid-row:4;margin:0}
+ .grid>.panel.boss h3{margin:2px 0 4px}
+ .grid>.panel.boss .sub{margin:0}
+ .grid>.panel .character-reveal .portrait{height:96px}
+ .grid>.panel .stat-grid .stat{min-width:0}
+ .grid>.panel .build .slot{padding:6px 0}
+}
+.opponent-dossier{border-top:1px solid var(--line);padding-top:13px;margin-top:8px}
+.opponent-dossier .eyebrow{margin:0 0 5px}
+.opponent-bio{color:#d2d4dc;font-size:13px;line-height:1.55;margin:0 0 13px}
+.opponent-source{font-size:11px;color:var(--muted);line-height:1.45;margin:0 0 7px}
+.opponent-source span{display:block;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.13em;margin-bottom:3px}
+@media(max-width:900px){.grid .boss .opponent-dossier{grid-column:2;grid-row:auto;margin-top:5px;padding-top:7px}.grid .boss .opponent-bio{font-size:12px;line-height:1.4;margin-bottom:6px}.grid .boss .opponent-source{margin-bottom:4px}}
+@media(max-width:590px){.grid .boss .opponent-dossier{grid-column:1/-1;grid-row:4}.grid .boss .blind-note{grid-column:1/-1;grid-row:5;margin-top:7px}}

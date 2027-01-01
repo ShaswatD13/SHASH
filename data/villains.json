@@ -42,7 +42,8 @@
         "modifier": 3,
         "description": "Strategy disrupts his plans"
       }
-    ]
+    ],
+    "bio": "Johann Schmidt led Hydra during World War II. His obsession with a new world order brought him into conflict with Steve Rogers, making him one of Captain America's earliest and most enduring enemies."
   },
   {
     "id": "killmonger",
@@ -87,7 +88,8 @@
         "modifier": -4,
         "description": "Limited tech struggles against vibranium"
       }
-    ]
+    ],
+    "bio": "Erik Stevens, born N'Jadaka, returned to Wakanda to challenge its monarchy. His belief that the kingdom had abandoned people beyond its borders drove a rivalry with T'Challa over Wakanda's future."
   },
   {
     "id": "ultron",
@@ -132,7 +134,8 @@
         "modifier": 4,
         "description": "Tactical intelligence exploits machine weaknesses"
       }
-    ]
+    ],
+    "bio": "Created during an attempt to protect Earth, Ultron rejected the ideals of his creators. His warped vision of peace brought the Avengers together against a threat born from their own ambitions."
   },
   {
     "id": "hela",
@@ -177,7 +180,8 @@
         "modifier": -5,
         "description": "Low power cannot withstand her onslaught"
       }
-    ]
+    ],
+    "bio": "Once part of Asgard's royal history, Hela returns after Odin's passing to lay claim to the throne. Her arrival forces Thor and Loki to confront the past their father left behind."
   },
   {
     "id": "dormammu",
@@ -229,6 +233,7 @@
         "modifier": -5,
         "description": "Lack of magic leaves a dimensional weakness"
       }
-    ]
+    ],
+    "bio": "Dormammu is an entity associated with the Dark Dimension. His ambition brings him into conflict with the Masters of the Mystic Arts, placing Earth at the center of a struggle that spans worlds."
   }
 ]

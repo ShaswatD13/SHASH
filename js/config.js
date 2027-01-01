@@ -8,4 +8,4 @@ export const MAX_ROUNDS = ATTRIBUTES.length;
 export const MAX_SKIPS = 1;
 
 
-export const DIFFICULTY_OFFSETS = Object.freeze({Easy:-6.99,Normal:-2.09,Hard:5.39,Extreme:10.19,Multiversal:-1.9});
+export const DIFFICULTY_OFFSETS = Object.freeze({"Easy":-6.05,"Normal":-0.86,"Hard":7.15,"Extreme":14.44,"Multiversal":2.11});

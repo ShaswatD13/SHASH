@@ -1,12 +1,13 @@
 {
+  "rosterSize": 150,
   "gamesPerDifficultyPerStrategy": 10000,
-  "calibration": "Strategic player; seed 20270101. Independent evaluation seed 20270301.",
+  "calibration": "Knowledge-estimate strategy (rounded ratings with bounded noise); seed 20270101. Independent evaluation seed 20270301.",
   "offsets": {
-    "Easy": -6.99,
-    "Normal": -2.09,
-    "Hard": 5.39,
-    "Extreme": 10.19,
-    "Multiversal": -1.9
+    "Easy": -6.05,
+    "Normal": -0.86,
+    "Hard": 7.15,
+    "Extreme": 14.44,
+    "Multiversal": 2.11
   },
   "targets": {
     "Easy": 0.8,
@@ -16,233 +17,310 @@
     "Multiversal": 0.15
   },
   "strategies": {
-    "strategic": {
+    "knowledge": {
       "Easy": {
-        "wins": 0.8016,
-        "expected": 0.8026263057043374,
-        "meanScore": 66.2711199999999,
-        "ranks": {
-          "SS": 3,
-          "S": 61,
-          "A": 977,
-          "B": 2456,
-          "C": 5250,
-          "D": 1159,
-          "E": 94
-        },
-        "skipRate": 0.9445
-      },
-      "Normal": {
-        "wins": 0.6014,
-        "expected": 0.6008185046554675,
-        "meanScore": 66.25910500000016,
-        "ranks": {
-          "SS": 3,
-          "S": 68,
-          "A": 998,
-          "B": 2483,
-          "C": 5170,
-          "D": 1189,
-          "E": 89
-        },
-        "skipRate": 0.947
-      },
-      "Hard": {
-        "wins": 0.4564,
-        "expected": 0.450299734010895,
-        "meanScore": 66.26514499999999,
+        "wins": 0.809,
+        "expected": 0.801760484304364,
+        "meanScore": 64.92758499999992,
         "ranks": {
           "SS": 1,
-          "S": 70,
-          "A": 960,
-          "B": 2500,
-          "C": 5199,
-          "D": 1170,
-          "E": 100
+          "S": 31,
+          "A": 553,
+          "B": 2150,
+          "C": 6027,
+          "D": 1177,
+          "E": 61
         },
-        "skipRate": 0.9485
+        "skipRate": 0.7513
+      },
+      "Normal": {
+        "wins": 0.597,
+        "expected": 0.5982371497964343,
+        "meanScore": 64.84300999999991,
+        "ranks": {
+          "SS": 3,
+          "S": 35,
+          "A": 533,
+          "B": 2105,
+          "C": 6037,
+          "D": 1239,
+          "E": 48
+        },
+        "skipRate": 0.7513
+      },
+      "Hard": {
+        "wins": 0.4396,
+        "expected": 0.4476304644007998,
+        "meanScore": 64.94505000000014,
+        "ranks": {
+          "SS": 5,
+          "S": 42,
+          "A": 558,
+          "B": 2163,
+          "C": 5943,
+          "D": 1229,
+          "E": 60
+        },
+        "skipRate": 0.7543
       },
       "Extreme": {
-        "wins": 0.2981,
-        "expected": 0.3008306444052281,
-        "meanScore": 66.20382500000022,
+        "wins": 0.3109,
+        "expected": 0.3041907470218168,
+        "meanScore": 65.02601999999997,
         "ranks": {
-          "SS": 3,
-          "S": 75,
-          "A": 986,
-          "B": 2476,
-          "C": 5143,
-          "D": 1223,
-          "E": 94
+          "SS": 2,
+          "S": 42,
+          "A": 540,
+          "B": 2197,
+          "C": 5940,
+          "D": 1232,
+          "E": 47
         },
-        "skipRate": 0.9506
+        "skipRate": 0.7542
       },
       "Multiversal": {
-        "wins": 0.1505,
-        "expected": 0.15033547153821472,
-        "meanScore": 66.18793999999964,
+        "wins": 0.1499,
+        "expected": 0.14861980245402534,
+        "meanScore": 64.80881500000004,
+        "ranks": {
+          "SS": 1,
+          "S": 27,
+          "A": 527,
+          "B": 2194,
+          "C": 5932,
+          "D": 1257,
+          "E": 62
+        },
+        "skipRate": 0.7622
+      }
+    },
+    "strategic": {
+      "Easy": {
+        "wins": 0.8492,
+        "expected": 0.8444666199413842,
+        "meanScore": 67.05396500000006,
+        "ranks": {
+          "SS": 2,
+          "S": 42,
+          "A": 766,
+          "B": 2806,
+          "C": 5561,
+          "D": 775,
+          "E": 48
+        },
+        "skipRate": 0.9234
+      },
+      "Normal": {
+        "wins": 0.6481,
+        "expected": 0.6475173222722841,
+        "meanScore": 66.91256000000008,
+        "ranks": {
+          "SS": 2,
+          "S": 55,
+          "A": 771,
+          "B": 2746,
+          "C": 5529,
+          "D": 852,
+          "E": 45
+        },
+        "skipRate": 0.9266
+      },
+      "Hard": {
+        "wins": 0.4968,
+        "expected": 0.497162356005994,
+        "meanScore": 67.03171499999976,
         "ranks": {
           "SS": 3,
-          "S": 61,
-          "A": 974,
-          "B": 2481,
-          "C": 5200,
-          "D": 1196,
-          "E": 85
+          "S": 54,
+          "A": 754,
+          "B": 2799,
+          "C": 5557,
+          "D": 786,
+          "E": 47
         },
-        "skipRate": 0.95
+        "skipRate": 0.921
+      },
+      "Extreme": {
+        "wins": 0.3533,
+        "expected": 0.35813145278974984,
+        "meanScore": 67.19819500000013,
+        "ranks": {
+          "SS": 2,
+          "S": 49,
+          "A": 825,
+          "B": 2797,
+          "C": 5518,
+          "D": 761,
+          "E": 48
+        },
+        "skipRate": 0.9224
+      },
+      "Multiversal": {
+        "wins": 0.1795,
+        "expected": 0.179235610430676,
+        "meanScore": 66.86814499999994,
+        "ranks": {
+          "SS": 2,
+          "S": 43,
+          "A": 789,
+          "B": 2720,
+          "C": 5568,
+          "D": 818,
+          "E": 60
+        },
+        "skipRate": 0.9295
       }
     },
     "greedy": {
       "Easy": {
-        "wins": 0.6726,
-        "expected": 0.6717233514497452,
-        "meanScore": 61.680169999999904,
+        "wins": 0.6995,
+        "expected": 0.7046724938367035,
+        "meanScore": 61.21630500000005,
         "ranks": {
-          "SS": 0,
-          "S": 41,
-          "A": 587,
-          "B": 1771,
-          "C": 4752,
-          "D": 2557,
-          "E": 292
+          "SS": 3,
+          "S": 20,
+          "A": 381,
+          "B": 1585,
+          "C": 5209,
+          "D": 2666,
+          "E": 136
         },
-        "skipRate": 0.9506
+        "skipRate": 0.96
       },
       "Normal": {
-        "wins": 0.4844,
-        "expected": 0.48976688988537026,
-        "meanScore": 61.446470000000296,
+        "wins": 0.5011,
+        "expected": 0.5068579567148523,
+        "meanScore": 61.192719999999575,
         "ranks": {
           "SS": 3,
-          "S": 34,
-          "A": 557,
-          "B": 1777,
-          "C": 4736,
-          "D": 2583,
-          "E": 310
+          "S": 22,
+          "A": 430,
+          "B": 1483,
+          "C": 5246,
+          "D": 2686,
+          "E": 130
         },
-        "skipRate": 0.9542
+        "skipRate": 0.9597
       },
       "Hard": {
-        "wins": 0.3548,
-        "expected": 0.3529495945935361,
-        "meanScore": 61.50071999999996,
+        "wins": 0.3552,
+        "expected": 0.35789757534972716,
+        "meanScore": 61.05853000000004,
         "ranks": {
           "SS": 1,
-          "S": 31,
-          "A": 579,
-          "B": 1751,
-          "C": 4772,
-          "D": 2563,
-          "E": 303
+          "S": 30,
+          "A": 380,
+          "B": 1474,
+          "C": 5279,
+          "D": 2706,
+          "E": 130
         },
-        "skipRate": 0.9535
+        "skipRate": 0.9606
       },
       "Extreme": {
-        "wins": 0.2296,
-        "expected": 0.22979674669268052,
-        "meanScore": 61.6274950000001,
+        "wins": 0.247,
+        "expected": 0.24500082341864782,
+        "meanScore": 61.31742499999989,
         "ranks": {
-          "SS": 3,
-          "S": 38,
-          "A": 584,
-          "B": 1788,
-          "C": 4767,
-          "D": 2500,
-          "E": 320
+          "SS": 1,
+          "S": 23,
+          "A": 380,
+          "B": 1584,
+          "C": 5310,
+          "D": 2581,
+          "E": 121
         },
-        "skipRate": 0.9505
+        "skipRate": 0.96
       },
       "Multiversal": {
-        "wins": 0.1242,
-        "expected": 0.12471322932391651,
-        "meanScore": 61.43692000000004,
+        "wins": 0.1324,
+        "expected": 0.12807968814277923,
+        "meanScore": 61.036885000000076,
         "ranks": {
           "SS": 2,
-          "S": 28,
-          "A": 589,
-          "B": 1760,
-          "C": 4678,
-          "D": 2626,
-          "E": 317
+          "S": 27,
+          "A": 386,
+          "B": 1489,
+          "C": 5207,
+          "D": 2758,
+          "E": 131
         },
-        "skipRate": 0.9533
+        "skipRate": 0.9635
       }
     },
     "random": {
       "Easy": {
-        "wins": 0.2664,
-        "expected": 0.2663692998557325,
-        "meanScore": 43.13187500000014,
+        "wins": 0.2907,
+        "expected": 0.29019873977049115,
+        "meanScore": 42.97881499999999,
         "ranks": {
           "SS": 0,
           "S": 0,
-          "A": 14,
-          "B": 99,
-          "C": 1301,
-          "D": 4205,
-          "E": 4381
+          "A": 5,
+          "B": 75,
+          "C": 1318,
+          "D": 4422,
+          "E": 4180
         },
         "skipRate": 0
       },
       "Normal": {
-        "wins": 0.1479,
-        "expected": 0.1471137472157875,
-        "meanScore": 43.35634500000003,
+        "wins": 0.155,
+        "expected": 0.15520323211420245,
+        "meanScore": 43.31171000000001,
         "ranks": {
           "SS": 0,
           "S": 0,
           "A": 7,
-          "B": 97,
-          "C": 1347,
-          "D": 4226,
-          "E": 4323
+          "B": 73,
+          "C": 1381,
+          "D": 4399,
+          "E": 4140
         },
         "skipRate": 0
       },
       "Hard": {
-        "wins": 0.0923,
-        "expected": 0.09412313689118464,
-        "meanScore": 43.18972000000008,
+        "wins": 0.1018,
+        "expected": 0.10206195751651086,
+        "meanScore": 43.276269999999954,
         "ranks": {
           "SS": 0,
           "S": 0,
-          "A": 7,
-          "B": 92,
-          "C": 1356,
-          "D": 4123,
-          "E": 4422
+          "A": 9,
+          "B": 63,
+          "C": 1370,
+          "D": 4447,
+          "E": 4111
         },
         "skipRate": 0
       },
       "Extreme": {
-        "wins": 0.0648,
-        "expected": 0.06268692615968274,
-        "meanScore": 43.21000000000002,
+        "wins": 0.0701,
+        "expected": 0.0706073550197359,
+        "meanScore": 43.20514499999994,
         "ranks": {
           "SS": 0,
           "S": 0,
-          "A": 3,
-          "B": 90,
-          "C": 1343,
-          "D": 4198,
-          "E": 4366
+          "A": 11,
+          "B": 73,
+          "C": 1315,
+          "D": 4455,
+          "E": 4146
         },
         "skipRate": 0
       },
       "Multiversal": {
-        "wins": 0.0509,
-        "expected": 0.05357820534967614,
-        "meanScore": 43.22761500000011,
+        "wins": 0.0505,
+        "expected": 0.05380507779967684,
+        "meanScore": 43.12051999999996,
         "ranks": {
           "SS": 0,
           "S": 0,
-          "A": 16,
-          "B": 109,
-          "C": 1263,
-          "D": 4254,
-          "E": 4358
+          "A": 6,
+          "B": 65,
+          "C": 1389,
+          "D": 4325,
+          "E": 4215
         },
         "skipRate": 0
       }
@@ -252,29 +330,9 @@
     "score": 100,
     "picks": [
       {
-        "attribute": "intelligence",
-        "character": "Shuri",
-        "value": 94
-      },
-      {
-        "attribute": "strength",
-        "character": "Groot",
-        "value": 83
-      },
-      {
-        "attribute": "technology",
+        "attribute": "speed",
         "character": "Iron Man",
-        "value": 97
-      },
-      {
-        "attribute": "combat",
-        "character": "Shang-Chi",
-        "value": 96
-      },
-      {
-        "attribute": "power",
-        "character": "Thor",
-        "value": 98
+        "value": 82
       },
       {
         "attribute": "magic",
@@ -282,9 +340,29 @@
         "value": 100
       },
       {
-        "attribute": "speed",
-        "character": "Captain Marvel",
+        "attribute": "power",
+        "character": "Surtur",
+        "value": 100
+      },
+      {
+        "attribute": "combat",
+        "character": "Thena",
         "value": 98
+      },
+      {
+        "attribute": "strength",
+        "character": "Sandman",
+        "value": 84
+      },
+      {
+        "attribute": "technology",
+        "character": "Kang the Conqueror",
+        "value": 99
+      },
+      {
+        "attribute": "intelligence",
+        "character": "The Watcher",
+        "value": 100
       }
     ]
   }

@@ -838,5 +838,3365 @@
       "notes": "Abilities are depicted in this title; numerical ratings are unverified fan estimates for gameplay."
     },
     "themeColor": "#fe82b9"
+  },
+  {
+    "id": "war-machine",
+    "characterId": "war-machine",
+    "name": "War Machine",
+    "version": "James Rhodes",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Epic",
+    "description": "Armored flight · Suit-based firepower.",
+    "stats": {
+      "strength": 74,
+      "speed": 72,
+      "magic": 0,
+      "combat": 84,
+      "technology": 92,
+      "intelligence": 72,
+      "power": 82
+    },
+    "abilities": [
+      "Armored flight",
+      "Suit-based firepower"
+    ],
+    "evidence": {
+      "title": "Iron Man 2",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "pepper-potts",
+    "characterId": "pepper-potts",
+    "name": "Pepper Potts",
+    "version": "Rescue",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Rare",
+    "description": "Rescue armor · Aerial support.",
+    "stats": {
+      "strength": 72,
+      "speed": 73,
+      "magic": 0,
+      "combat": 47,
+      "technology": 90,
+      "intelligence": 77,
+      "power": 76
+    },
+    "abilities": [
+      "Rescue armor",
+      "Aerial support"
+    ],
+    "evidence": {
+      "title": "Avengers: Endgame",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "happy-hogan",
+    "characterId": "happy-hogan",
+    "name": "Happy Hogan",
+    "version": "Stark security",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Protective security · Driving.",
+    "stats": {
+      "strength": 26,
+      "speed": 24,
+      "magic": 0,
+      "combat": 51,
+      "technology": 29,
+      "intelligence": 52,
+      "power": 8
+    },
+    "abilities": [
+      "Protective security",
+      "Driving"
+    ],
+    "evidence": {
+      "title": "Iron Man 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "phil-coulson",
+    "characterId": "phil-coulson",
+    "name": "Phil Coulson",
+    "version": "S.H.I.E.L.D. agent",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Field operations · Leadership.",
+    "stats": {
+      "strength": 23,
+      "speed": 24,
+      "magic": 0,
+      "combat": 61,
+      "technology": 48,
+      "intelligence": 77,
+      "power": 10
+    },
+    "abilities": [
+      "Field operations",
+      "Leadership"
+    ],
+    "evidence": {
+      "title": "The Avengers",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "erik-selvig",
+    "characterId": "erik-selvig",
+    "name": "Erik Selvig",
+    "version": "Astrophysicist",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Astrophysics · Scientific investigation.",
+    "stats": {
+      "strength": 14,
+      "speed": 15,
+      "magic": 0,
+      "combat": 10,
+      "technology": 82,
+      "intelligence": 93,
+      "power": 5
+    },
+    "abilities": [
+      "Astrophysics",
+      "Scientific investigation"
+    ],
+    "evidence": {
+      "title": "Thor: The Dark World",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "mighty-thor",
+    "characterId": "mighty-thor",
+    "name": "Mighty Thor",
+    "version": "Jane Foster",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Legendary",
+    "description": "Mjolnir · Lightning.",
+    "stats": {
+      "strength": 91,
+      "speed": 79,
+      "magic": 20,
+      "combat": 73,
+      "technology": 20,
+      "intelligence": 89,
+      "power": 94
+    },
+    "abilities": [
+      "Mjolnir",
+      "Lightning"
+    ],
+    "evidence": {
+      "title": "Thor: Love and Thunder",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "darcy-lewis",
+    "characterId": "darcy-lewis",
+    "name": "Darcy Lewis",
+    "version": "Astrophysicist",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Scientific analysis · Investigation.",
+    "stats": {
+      "strength": 16,
+      "speed": 17,
+      "magic": 0,
+      "combat": 10,
+      "technology": 76,
+      "intelligence": 83,
+      "power": 4
+    },
+    "abilities": [
+      "Scientific analysis",
+      "Investigation"
+    ],
+    "evidence": {
+      "title": "WandaVision",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "heimdall",
+    "characterId": "heimdall",
+    "name": "Heimdall",
+    "version": "Asgard guardian",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Epic",
+    "description": "Cosmic perception · Swordsmanship.",
+    "stats": {
+      "strength": 73,
+      "speed": 62,
+      "magic": 72,
+      "combat": 88,
+      "technology": 20,
+      "intelligence": 76,
+      "power": 77
+    },
+    "abilities": [
+      "Cosmic perception",
+      "Swordsmanship"
+    ],
+    "evidence": {
+      "title": "Thor: The Dark World",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "odin",
+    "characterId": "odin",
+    "name": "Odin",
+    "version": "All-Father",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Mythic",
+    "description": "Asgardian enchantment · Banishment.",
+    "stats": {
+      "strength": 95,
+      "speed": 72,
+      "magic": 96,
+      "combat": 88,
+      "technology": 22,
+      "intelligence": 91,
+      "power": 98
+    },
+    "abilities": [
+      "Asgardian enchantment",
+      "Banishment"
+    ],
+    "evidence": {
+      "title": "Thor",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "lady-sif",
+    "characterId": "lady-sif",
+    "name": "Lady Sif",
+    "version": "Asgardian warrior",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Rare",
+    "description": "Swordsmanship · Shield combat.",
+    "stats": {
+      "strength": 69,
+      "speed": 56,
+      "magic": 0,
+      "combat": 88,
+      "technology": 16,
+      "intelligence": 57,
+      "power": 50
+    },
+    "abilities": [
+      "Swordsmanship",
+      "Shield combat"
+    ],
+    "evidence": {
+      "title": "Thor",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "valkyrie",
+    "characterId": "valkyrie",
+    "name": "Valkyrie",
+    "version": "Brunnhilde",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Epic",
+    "description": "Asgardian strength · Swordsmanship.",
+    "stats": {
+      "strength": 79,
+      "speed": 65,
+      "magic": 0,
+      "combat": 94,
+      "technology": 24,
+      "intelligence": 65,
+      "power": 67
+    },
+    "abilities": [
+      "Asgardian strength",
+      "Swordsmanship"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "korg",
+    "characterId": "korg",
+    "name": "Korg",
+    "version": "Kronan gladiator",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Rare",
+    "description": "Rock body · Physical combat.",
+    "stats": {
+      "strength": 80,
+      "speed": 34,
+      "magic": 0,
+      "combat": 69,
+      "technology": 29,
+      "intelligence": 48,
+      "power": 54
+    },
+    "abilities": [
+      "Rock body",
+      "Physical combat"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "namor",
+    "characterId": "namor",
+    "name": "Namor",
+    "version": "K'uk'ulkan",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Legendary",
+    "description": "Amphibious strength · Winged flight.",
+    "stats": {
+      "strength": 94,
+      "speed": 87,
+      "magic": 0,
+      "combat": 87,
+      "technology": 37,
+      "intelligence": 82,
+      "power": 91
+    },
+    "abilities": [
+      "Amphibious strength",
+      "Winged flight"
+    ],
+    "evidence": {
+      "title": "Black Panther: Wakanda Forever",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "fandral",
+    "characterId": "fandral",
+    "name": "Fandral",
+    "version": "Warriors Three",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Rare",
+    "description": "Swordsmanship · Asgardian resilience.",
+    "stats": {
+      "strength": 65,
+      "speed": 51,
+      "magic": 0,
+      "combat": 83,
+      "technology": 14,
+      "intelligence": 50,
+      "power": 44
+    },
+    "abilities": [
+      "Swordsmanship",
+      "Asgardian resilience"
+    ],
+    "evidence": {
+      "title": "Thor",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "volstagg",
+    "characterId": "volstagg",
+    "name": "Volstagg",
+    "version": "Warriors Three",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Rare",
+    "description": "Physical strength · Axe combat.",
+    "stats": {
+      "strength": 78,
+      "speed": 39,
+      "magic": 0,
+      "combat": 79,
+      "technology": 14,
+      "intelligence": 48,
+      "power": 48
+    },
+    "abilities": [
+      "Physical strength",
+      "Axe combat"
+    ],
+    "evidence": {
+      "title": "Thor",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "hogun",
+    "characterId": "hogun",
+    "name": "Hogun",
+    "version": "Warriors Three",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Rare",
+    "description": "Mace combat · Asgardian resilience.",
+    "stats": {
+      "strength": 66,
+      "speed": 51,
+      "magic": 0,
+      "combat": 83,
+      "technology": 14,
+      "intelligence": 54,
+      "power": 44
+    },
+    "abilities": [
+      "Mace combat",
+      "Asgardian resilience"
+    ],
+    "evidence": {
+      "title": "Thor",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "frigga",
+    "characterId": "frigga",
+    "name": "Frigga",
+    "version": "Queen of Asgard",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Illusions · Swordsmanship.",
+    "stats": {
+      "strength": 58,
+      "speed": 43,
+      "magic": 87,
+      "combat": 79,
+      "technology": 10,
+      "intelligence": 83,
+      "power": 78
+    },
+    "abilities": [
+      "Illusions",
+      "Swordsmanship"
+    ],
+    "evidence": {
+      "title": "Thor: The Dark World",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "surtur",
+    "characterId": "surtur",
+    "name": "Surtur",
+    "version": "Crowned fire demon",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Fire manipulation · Giant form.",
+    "stats": {
+      "strength": 98,
+      "speed": 58,
+      "magic": 82,
+      "combat": 80,
+      "technology": 0,
+      "intelligence": 57,
+      "power": 100
+    },
+    "abilities": [
+      "Fire manipulation",
+      "Giant form"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "kurse",
+    "characterId": "kurse",
+    "name": "Kurse",
+    "version": "Algrim",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Enhanced strength · Durability.",
+    "stats": {
+      "strength": 95,
+      "speed": 53,
+      "magic": 0,
+      "combat": 76,
+      "technology": 18,
+      "intelligence": 50,
+      "power": 83
+    },
+    "abilities": [
+      "Enhanced strength",
+      "Durability"
+    ],
+    "evidence": {
+      "title": "Thor: The Dark World",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "malekith",
+    "characterId": "malekith",
+    "name": "Malekith",
+    "version": "Dark Elf with Aether",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Legendary",
+    "description": "Aether manipulation · Dark Elf technology.",
+    "stats": {
+      "strength": 73,
+      "speed": 58,
+      "magic": 40,
+      "combat": 71,
+      "technology": 74,
+      "intelligence": 79,
+      "power": 95
+    },
+    "abilities": [
+      "Aether manipulation",
+      "Dark Elf technology"
+    ],
+    "evidence": {
+      "title": "Thor: The Dark World",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "grandmaster",
+    "characterId": "grandmaster",
+    "name": "Grandmaster",
+    "version": "Sakaar ruler",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Uncommon",
+    "description": "Sakaar resources · Political manipulation.",
+    "stats": {
+      "strength": 20,
+      "speed": 20,
+      "magic": 0,
+      "combat": 18,
+      "technology": 75,
+      "intelligence": 78,
+      "power": 27
+    },
+    "abilities": [
+      "Sakaar resources",
+      "Political manipulation"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "skurge",
+    "characterId": "skurge",
+    "name": "Skurge",
+    "version": "Asgardian executioner",
+    "universe": "MCU",
+    "category": "Asgardian",
+    "rarity": "Rare",
+    "description": "Asgardian strength · Weapon proficiency.",
+    "stats": {
+      "strength": 72,
+      "speed": 45,
+      "magic": 0,
+      "combat": 75,
+      "technology": 48,
+      "intelligence": 50,
+      "power": 54
+    },
+    "abilities": [
+      "Asgardian strength",
+      "Weapon proficiency"
+    ],
+    "evidence": {
+      "title": "Thor: Ragnarok",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "gorr",
+    "characterId": "gorr",
+    "name": "Gorr",
+    "version": "God Butcher",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Necrosword · Shadow manipulation.",
+    "stats": {
+      "strength": 82,
+      "speed": 75,
+      "magic": 82,
+      "combat": 88,
+      "technology": 10,
+      "intelligence": 74,
+      "power": 95
+    },
+    "abilities": [
+      "Necrosword",
+      "Shadow manipulation"
+    ],
+    "evidence": {
+      "title": "Thor: Love and Thunder",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "star-lord",
+    "characterId": "star-lord",
+    "name": "Star-Lord",
+    "version": "Peter Quill",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Rare",
+    "description": "Jet-assisted movement · Energy blasters.",
+    "stats": {
+      "strength": 37,
+      "speed": 59,
+      "magic": 0,
+      "combat": 80,
+      "technology": 76,
+      "intelligence": 72,
+      "power": 52
+    },
+    "abilities": [
+      "Jet-assisted movement",
+      "Energy blasters"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "nebula",
+    "characterId": "nebula",
+    "name": "Nebula",
+    "version": "Cybernetically enhanced",
+    "universe": "MCU",
+    "category": "Synthetic",
+    "rarity": "Epic",
+    "description": "Cybernetic upgrades · Combat skill.",
+    "stats": {
+      "strength": 71,
+      "speed": 62,
+      "magic": 0,
+      "combat": 91,
+      "technology": 88,
+      "intelligence": 72,
+      "power": 68
+    },
+    "abilities": [
+      "Cybernetic upgrades",
+      "Combat skill"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "mantis",
+    "characterId": "mantis",
+    "name": "Mantis",
+    "version": "Guardian",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Empathic manipulation · Sleep induction.",
+    "stats": {
+      "strength": 26,
+      "speed": 32,
+      "magic": 0,
+      "combat": 37,
+      "technology": 15,
+      "intelligence": 57,
+      "power": 86
+    },
+    "abilities": [
+      "Empathic manipulation",
+      "Sleep induction"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "yondu",
+    "characterId": "yondu",
+    "name": "Yondu",
+    "version": "Ravager captain",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Rare",
+    "description": "Yaka arrow control · Leadership.",
+    "stats": {
+      "strength": 30,
+      "speed": 37,
+      "magic": 0,
+      "combat": 77,
+      "technology": 83,
+      "intelligence": 70,
+      "power": 76
+    },
+    "abilities": [
+      "Yaka arrow control",
+      "Leadership"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "kraglin",
+    "characterId": "kraglin",
+    "name": "Kraglin",
+    "version": "Ravager archer",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Uncommon",
+    "description": "Yaka arrow control · Piloting.",
+    "stats": {
+      "strength": 27,
+      "speed": 30,
+      "magic": 0,
+      "combat": 48,
+      "technology": 70,
+      "intelligence": 49,
+      "power": 56
+    },
+    "abilities": [
+      "Yaka arrow control",
+      "Piloting"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "cosmo",
+    "characterId": "cosmo",
+    "name": "Cosmo",
+    "version": "Telekinetic dog",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Telekinesis · Telepathic communication.",
+    "stats": {
+      "strength": 17,
+      "speed": 44,
+      "magic": 0,
+      "combat": 30,
+      "technology": 22,
+      "intelligence": 65,
+      "power": 85
+    },
+    "abilities": [
+      "Telekinesis",
+      "Telepathic communication"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "adam-warlock",
+    "characterId": "adam-warlock",
+    "name": "Adam Warlock",
+    "version": "Sovereign creation",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Legendary",
+    "description": "Cosmic energy · Flight.",
+    "stats": {
+      "strength": 92,
+      "speed": 89,
+      "magic": 0,
+      "combat": 64,
+      "technology": 21,
+      "intelligence": 47,
+      "power": 94
+    },
+    "abilities": [
+      "Cosmic energy",
+      "Flight"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "sersi",
+    "characterId": "sersi",
+    "name": "Sersi",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Epic",
+    "description": "Matter transmutation · Enhanced durability.",
+    "stats": {
+      "strength": 68,
+      "speed": 50,
+      "magic": 0,
+      "combat": 47,
+      "technology": 22,
+      "intelligence": 78,
+      "power": 94
+    },
+    "abilities": [
+      "Matter transmutation",
+      "Enhanced durability"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "ikaris",
+    "characterId": "ikaris",
+    "name": "Ikaris",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Legendary",
+    "description": "Flight · Energy beams.",
+    "stats": {
+      "strength": 92,
+      "speed": 90,
+      "magic": 0,
+      "combat": 88,
+      "technology": 20,
+      "intelligence": 69,
+      "power": 96
+    },
+    "abilities": [
+      "Flight",
+      "Energy beams"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "kingo",
+    "characterId": "kingo",
+    "name": "Kingo",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Epic",
+    "description": "Cosmic projectiles · Enhanced durability.",
+    "stats": {
+      "strength": 66,
+      "speed": 57,
+      "magic": 0,
+      "combat": 76,
+      "technology": 20,
+      "intelligence": 58,
+      "power": 82
+    },
+    "abilities": [
+      "Cosmic projectiles",
+      "Enhanced durability"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "sprite",
+    "characterId": "sprite",
+    "name": "Sprite",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Rare",
+    "description": "Illusion projection · Deception.",
+    "stats": {
+      "strength": 45,
+      "speed": 38,
+      "magic": 0,
+      "combat": 36,
+      "technology": 15,
+      "intelligence": 74,
+      "power": 80
+    },
+    "abilities": [
+      "Illusion projection",
+      "Deception"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "phastos",
+    "characterId": "phastos",
+    "name": "Phastos",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Epic",
+    "description": "Cosmic engineering · Inventive technology.",
+    "stats": {
+      "strength": 67,
+      "speed": 40,
+      "magic": 0,
+      "combat": 59,
+      "technology": 98,
+      "intelligence": 97,
+      "power": 79
+    },
+    "abilities": [
+      "Cosmic engineering",
+      "Inventive technology"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "makkari",
+    "characterId": "makkari",
+    "name": "Makkari",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Legendary",
+    "description": "Superhuman speed · High-speed combat.",
+    "stats": {
+      "strength": 82,
+      "speed": 99,
+      "magic": 0,
+      "combat": 86,
+      "technology": 18,
+      "intelligence": 69,
+      "power": 87
+    },
+    "abilities": [
+      "Superhuman speed",
+      "High-speed combat"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "druig",
+    "characterId": "druig",
+    "name": "Druig",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Epic",
+    "description": "Mind control · Mental influence.",
+    "stats": {
+      "strength": 65,
+      "speed": 39,
+      "magic": 0,
+      "combat": 43,
+      "technology": 15,
+      "intelligence": 76,
+      "power": 91
+    },
+    "abilities": [
+      "Mind control",
+      "Mental influence"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "gilgamesh",
+    "characterId": "gilgamesh",
+    "name": "Gilgamesh",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Epic",
+    "description": "Enhanced strength · Energy-enhanced strikes.",
+    "stats": {
+      "strength": 95,
+      "speed": 56,
+      "magic": 0,
+      "combat": 91,
+      "technology": 12,
+      "intelligence": 54,
+      "power": 89
+    },
+    "abilities": [
+      "Enhanced strength",
+      "Energy-enhanced strikes"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "thena",
+    "characterId": "thena",
+    "name": "Thena",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Legendary",
+    "description": "Energy weapon manifestation · Combat mastery.",
+    "stats": {
+      "strength": 81,
+      "speed": 75,
+      "magic": 0,
+      "combat": 98,
+      "technology": 16,
+      "intelligence": 72,
+      "power": 91
+    },
+    "abilities": [
+      "Energy weapon manifestation",
+      "Combat mastery"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "ajak",
+    "characterId": "ajak",
+    "name": "Ajak",
+    "version": "Eternal",
+    "universe": "MCU",
+    "category": "Eternal",
+    "rarity": "Rare",
+    "description": "Healing · Leadership.",
+    "stats": {
+      "strength": 65,
+      "speed": 40,
+      "magic": 0,
+      "combat": 42,
+      "technology": 17,
+      "intelligence": 88,
+      "power": 76
+    },
+    "abilities": [
+      "Healing",
+      "Leadership"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "arishem",
+    "characterId": "arishem",
+    "name": "Arishem",
+    "version": "Celestial",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Celestial scale · Cosmic judgment.",
+    "stats": {
+      "strength": 100,
+      "speed": 74,
+      "magic": 0,
+      "combat": 45,
+      "technology": 79,
+      "intelligence": 98,
+      "power": 100
+    },
+    "abilities": [
+      "Celestial scale",
+      "Cosmic judgment"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "kro",
+    "characterId": "kro",
+    "name": "Kro",
+    "version": "Evolved Deviant",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Absorbed abilities · Enhanced form.",
+    "stats": {
+      "strength": 88,
+      "speed": 76,
+      "magic": 0,
+      "combat": 80,
+      "technology": 10,
+      "intelligence": 53,
+      "power": 89
+    },
+    "abilities": [
+      "Absorbed abilities",
+      "Enhanced form"
+    ],
+    "evidence": {
+      "title": "Eternals",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "thanos",
+    "characterId": "thanos",
+    "name": "Thanos",
+    "version": "Titan warlord",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Legendary",
+    "description": "Superhuman strength · Combat strategy.",
+    "stats": {
+      "strength": 97,
+      "speed": 69,
+      "magic": 0,
+      "combat": 96,
+      "technology": 65,
+      "intelligence": 88,
+      "power": 91
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Combat strategy"
+    ],
+    "evidence": {
+      "title": "Avengers: Endgame",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "ebony-maw",
+    "characterId": "ebony-maw",
+    "name": "Ebony Maw",
+    "version": "Black Order",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Telekinesis · Control of surroundings.",
+    "stats": {
+      "strength": 30,
+      "speed": 46,
+      "magic": 0,
+      "combat": 69,
+      "technology": 20,
+      "intelligence": 86,
+      "power": 93
+    },
+    "abilities": [
+      "Telekinesis",
+      "Control of surroundings"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "cull-obsidian",
+    "characterId": "cull-obsidian",
+    "name": "Cull Obsidian",
+    "version": "Black Order",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Heavy strength · Physical combat.",
+    "stats": {
+      "strength": 92,
+      "speed": 48,
+      "magic": 0,
+      "combat": 84,
+      "technology": 38,
+      "intelligence": 45,
+      "power": 77
+    },
+    "abilities": [
+      "Heavy strength",
+      "Physical combat"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "proxima-midnight",
+    "characterId": "proxima-midnight",
+    "name": "Proxima Midnight",
+    "version": "Black Order",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Rare",
+    "description": "Spear combat · Enhanced agility.",
+    "stats": {
+      "strength": 73,
+      "speed": 62,
+      "magic": 0,
+      "combat": 92,
+      "technology": 50,
+      "intelligence": 63,
+      "power": 71
+    },
+    "abilities": [
+      "Spear combat",
+      "Enhanced agility"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "corvus-glaive",
+    "characterId": "corvus-glaive",
+    "name": "Corvus Glaive",
+    "version": "Black Order",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Rare",
+    "description": "Glaive combat · Enhanced agility.",
+    "stats": {
+      "strength": 75,
+      "speed": 60,
+      "magic": 0,
+      "combat": 92,
+      "technology": 53,
+      "intelligence": 64,
+      "power": 73
+    },
+    "abilities": [
+      "Glaive combat",
+      "Enhanced agility"
+    ],
+    "evidence": {
+      "title": "Avengers: Infinity War",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ronan",
+    "characterId": "ronan",
+    "name": "Ronan",
+    "version": "Power Stone",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Legendary",
+    "description": "Power Stone energy · Kree combat.",
+    "stats": {
+      "strength": 88,
+      "speed": 48,
+      "magic": 0,
+      "combat": 86,
+      "technology": 57,
+      "intelligence": 73,
+      "power": 97
+    },
+    "abilities": [
+      "Power Stone energy",
+      "Kree combat"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "ego",
+    "characterId": "ego",
+    "name": "Ego",
+    "version": "Living planet",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Celestial manifestation · Matter manipulation.",
+    "stats": {
+      "strength": 100,
+      "speed": 72,
+      "magic": 0,
+      "combat": 68,
+      "technology": 63,
+      "intelligence": 92,
+      "power": 99
+    },
+    "abilities": [
+      "Celestial manifestation",
+      "Matter manipulation"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "collector",
+    "characterId": "collector",
+    "name": "Collector",
+    "version": "Taneleer Tivan",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Uncommon",
+    "description": "Artifact collection · Cosmic knowledge.",
+    "stats": {
+      "strength": 21,
+      "speed": 19,
+      "magic": 0,
+      "combat": 17,
+      "technology": 75,
+      "intelligence": 77,
+      "power": 17
+    },
+    "abilities": [
+      "Artifact collection",
+      "Cosmic knowledge"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "high-evolutionary",
+    "characterId": "high-evolutionary",
+    "name": "High Evolutionary",
+    "version": "Counter-Earth architect",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Epic",
+    "description": "Genetic engineering · Gravity technology.",
+    "stats": {
+      "strength": 43,
+      "speed": 42,
+      "magic": 0,
+      "combat": 46,
+      "technology": 96,
+      "intelligence": 96,
+      "power": 84
+    },
+    "abilities": [
+      "Genetic engineering",
+      "Gravity technology"
+    ],
+    "evidence": {
+      "title": "Guardians of the Galaxy Vol. 3",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "monica-rambeau",
+    "characterId": "monica-rambeau",
+    "name": "Monica Rambeau",
+    "version": "Spectrum",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Light-spectrum manipulation · Energy absorption.",
+    "stats": {
+      "strength": 50,
+      "speed": 82,
+      "magic": 0,
+      "combat": 54,
+      "technology": 38,
+      "intelligence": 75,
+      "power": 93
+    },
+    "abilities": [
+      "Light-spectrum manipulation",
+      "Energy absorption"
+    ],
+    "evidence": {
+      "title": "The Marvels",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "ms-marvel",
+    "characterId": "ms-marvel",
+    "name": "Ms. Marvel",
+    "version": "Kamala Khan",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Hard-light constructs · Energy projection.",
+    "stats": {
+      "strength": 52,
+      "speed": 63,
+      "magic": 0,
+      "combat": 58,
+      "technology": 29,
+      "intelligence": 64,
+      "power": 87
+    },
+    "abilities": [
+      "Hard-light constructs",
+      "Energy projection"
+    ],
+    "evidence": {
+      "title": "The Marvels",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "dar-benn",
+    "characterId": "dar-benn",
+    "name": "Dar-Benn",
+    "version": "Kree revolutionary",
+    "universe": "MCU",
+    "category": "Alien",
+    "rarity": "Epic",
+    "description": "Quantum band · Kree combat.",
+    "stats": {
+      "strength": 79,
+      "speed": 65,
+      "magic": 0,
+      "combat": 86,
+      "technology": 62,
+      "intelligence": 74,
+      "power": 89
+    },
+    "abilities": [
+      "Quantum band",
+      "Kree combat"
+    ],
+    "evidence": {
+      "title": "The Marvels",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "mister-fantastic",
+    "characterId": "mister-fantastic",
+    "name": "Mister Fantastic",
+    "version": "Reed Richards",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Elasticity · Scientific engineering.",
+    "stats": {
+      "strength": 70,
+      "speed": 48,
+      "magic": 0,
+      "combat": 51,
+      "technology": 98,
+      "intelligence": 99,
+      "power": 82
+    },
+    "abilities": [
+      "Elasticity",
+      "Scientific engineering"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "invisible-woman",
+    "characterId": "invisible-woman",
+    "name": "Invisible Woman",
+    "version": "Sue Storm",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Enhanced",
+    "rarity": "Legendary",
+    "description": "Invisibility · Force fields.",
+    "stats": {
+      "strength": 35,
+      "speed": 50,
+      "magic": 0,
+      "combat": 62,
+      "technology": 32,
+      "intelligence": 83,
+      "power": 97
+    },
+    "abilities": [
+      "Invisibility",
+      "Force fields"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "human-torch",
+    "characterId": "human-torch",
+    "name": "Human Torch",
+    "version": "Johnny Storm",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Flame projection · Flight.",
+    "stats": {
+      "strength": 42,
+      "speed": 86,
+      "magic": 0,
+      "combat": 61,
+      "technology": 35,
+      "intelligence": 66,
+      "power": 91
+    },
+    "abilities": [
+      "Flame projection",
+      "Flight"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "the-thing",
+    "characterId": "the-thing",
+    "name": "The Thing",
+    "version": "Ben Grimm",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Rock-like body · Superhuman strength.",
+    "stats": {
+      "strength": 94,
+      "speed": 44,
+      "magic": 0,
+      "combat": 82,
+      "technology": 26,
+      "intelligence": 57,
+      "power": 85
+    },
+    "abilities": [
+      "Rock-like body",
+      "Superhuman strength"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "galactus",
+    "characterId": "galactus",
+    "name": "Galactus",
+    "version": "Devourer of worlds",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Cosmic scale · Planetary threat.",
+    "stats": {
+      "strength": 100,
+      "speed": 75,
+      "magic": 0,
+      "combat": 58,
+      "technology": 79,
+      "intelligence": 94,
+      "power": 100
+    },
+    "abilities": [
+      "Cosmic scale",
+      "Planetary threat"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "silver-surfer",
+    "characterId": "silver-surfer",
+    "name": "Silver Surfer",
+    "version": "Shalla-Bal",
+    "universe": "MCU · First Steps alternate Earth",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Cosmic energy · Surfboard-assisted flight.",
+    "stats": {
+      "strength": 88,
+      "speed": 99,
+      "magic": 0,
+      "combat": 76,
+      "technology": 31,
+      "intelligence": 77,
+      "power": 98
+    },
+    "abilities": [
+      "Cosmic energy",
+      "Surfboard-assisted flight"
+    ],
+    "evidence": {
+      "title": "The Fantastic Four: First Steps",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "daredevil",
+    "characterId": "daredevil",
+    "name": "Daredevil",
+    "version": "Matt Murdock",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Rare",
+    "description": "Enhanced senses · Martial arts.",
+    "stats": {
+      "strength": 37,
+      "speed": 41,
+      "magic": 0,
+      "combat": 95,
+      "technology": 28,
+      "intelligence": 78,
+      "power": 36
+    },
+    "abilities": [
+      "Enhanced senses",
+      "Martial arts"
+    ],
+    "evidence": {
+      "title": "Daredevil",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "kingpin",
+    "characterId": "kingpin",
+    "name": "Kingpin",
+    "version": "Wilson Fisk",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Physical strength · Criminal strategy.",
+    "stats": {
+      "strength": 46,
+      "speed": 26,
+      "magic": 0,
+      "combat": 73,
+      "technology": 29,
+      "intelligence": 82,
+      "power": 28
+    },
+    "abilities": [
+      "Physical strength",
+      "Criminal strategy"
+    ],
+    "evidence": {
+      "title": "Daredevil",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "punisher",
+    "characterId": "punisher",
+    "name": "Punisher",
+    "version": "Frank Castle",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Tactical training · Close-quarters combat.",
+    "stats": {
+      "strength": 32,
+      "speed": 30,
+      "magic": 0,
+      "combat": 90,
+      "technology": 56,
+      "intelligence": 73,
+      "power": 31
+    },
+    "abilities": [
+      "Tactical training",
+      "Close-quarters combat"
+    ],
+    "evidence": {
+      "title": "The Punisher",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "echo",
+    "characterId": "echo",
+    "name": "Echo",
+    "version": "Maya Lopez",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Rare",
+    "description": "Combat skill · Ancestral power.",
+    "stats": {
+      "strength": 31,
+      "speed": 38,
+      "magic": 45,
+      "combat": 87,
+      "technology": 24,
+      "intelligence": 66,
+      "power": 60
+    },
+    "abilities": [
+      "Combat skill",
+      "Ancestral power"
+    ],
+    "evidence": {
+      "title": "Echo",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "jessica-jones",
+    "characterId": "jessica-jones",
+    "name": "Jessica Jones",
+    "version": "Alias investigator",
+    "universe": "MCU · Marvel Television",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Superhuman strength · Investigation.",
+    "stats": {
+      "strength": 78,
+      "speed": 44,
+      "magic": 0,
+      "combat": 53,
+      "technology": 17,
+      "intelligence": 74,
+      "power": 55
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Investigation"
+    ],
+    "evidence": {
+      "title": "Jessica Jones",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "luke-cage",
+    "characterId": "luke-cage",
+    "name": "Luke Cage",
+    "version": "Harlem protector",
+    "universe": "MCU · Marvel Television",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Durability · Enhanced strength.",
+    "stats": {
+      "strength": 90,
+      "speed": 40,
+      "magic": 0,
+      "combat": 70,
+      "technology": 12,
+      "intelligence": 62,
+      "power": 72
+    },
+    "abilities": [
+      "Durability",
+      "Enhanced strength"
+    ],
+    "evidence": {
+      "title": "Luke Cage",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "iron-fist",
+    "characterId": "iron-fist",
+    "name": "Iron Fist",
+    "version": "Danny Rand",
+    "universe": "MCU · Marvel Television",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Chi focus · Martial arts.",
+    "stats": {
+      "strength": 56,
+      "speed": 53,
+      "magic": 78,
+      "combat": 92,
+      "technology": 10,
+      "intelligence": 65,
+      "power": 82
+    },
+    "abilities": [
+      "Chi focus",
+      "Martial arts"
+    ],
+    "evidence": {
+      "title": "Iron Fist",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "elektra",
+    "characterId": "elektra",
+    "name": "Elektra",
+    "version": "Black Sky",
+    "universe": "MCU · Marvel Television",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Martial arts · Weapon proficiency.",
+    "stats": {
+      "strength": 56,
+      "speed": 54,
+      "magic": 10,
+      "combat": 94,
+      "technology": 16,
+      "intelligence": 64,
+      "power": 57
+    },
+    "abilities": [
+      "Martial arts",
+      "Weapon proficiency"
+    ],
+    "evidence": {
+      "title": "The Defenders",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "bullseye",
+    "characterId": "bullseye",
+    "name": "Bullseye",
+    "version": "Benjamin Poindexter",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Exceptional accuracy · Improvised weapon skill.",
+    "stats": {
+      "strength": 29,
+      "speed": 35,
+      "magic": 0,
+      "combat": 90,
+      "technology": 30,
+      "intelligence": 57,
+      "power": 34
+    },
+    "abilities": [
+      "Exceptional accuracy",
+      "Improvised weapon skill"
+    ],
+    "evidence": {
+      "title": "Daredevil",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "misty-knight",
+    "characterId": "misty-knight",
+    "name": "Misty Knight",
+    "version": "Detective with prosthesis",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Cybernetic arm · Investigation.",
+    "stats": {
+      "strength": 42,
+      "speed": 28,
+      "magic": 0,
+      "combat": 72,
+      "technology": 64,
+      "intelligence": 74,
+      "power": 34
+    },
+    "abilities": [
+      "Cybernetic arm",
+      "Investigation"
+    ],
+    "evidence": {
+      "title": "Luke Cage",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "colleen-wing",
+    "characterId": "colleen-wing",
+    "name": "Colleen Wing",
+    "version": "Iron Fist ally",
+    "universe": "MCU · Marvel Television",
+    "category": "Mystic",
+    "rarity": "Rare",
+    "description": "Swordsmanship · Chi focus.",
+    "stats": {
+      "strength": 37,
+      "speed": 44,
+      "magic": 68,
+      "combat": 93,
+      "technology": 10,
+      "intelligence": 66,
+      "power": 67
+    },
+    "abilities": [
+      "Swordsmanship",
+      "Chi focus"
+    ],
+    "evidence": {
+      "title": "Iron Fist",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ironheart",
+    "characterId": "ironheart",
+    "name": "Ironheart",
+    "version": "Riri Williams",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Epic",
+    "description": "Powered armor · Engineering.",
+    "stats": {
+      "strength": 73,
+      "speed": 74,
+      "magic": 0,
+      "combat": 45,
+      "technology": 96,
+      "intelligence": 96,
+      "power": 82
+    },
+    "abilities": [
+      "Powered armor",
+      "Engineering"
+    ],
+    "evidence": {
+      "title": "Black Panther: Wakanda Forever",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "sentry",
+    "characterId": "sentry",
+    "name": "Sentry",
+    "version": "Robert Reynolds",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Superhuman strength · Energy and flight.",
+    "stats": {
+      "strength": 98,
+      "speed": 95,
+      "magic": 0,
+      "combat": 72,
+      "technology": 15,
+      "intelligence": 55,
+      "power": 100
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Energy and flight"
+    ],
+    "evidence": {
+      "title": "Thunderbolts*",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "quicksilver",
+    "characterId": "quicksilver",
+    "name": "Quicksilver",
+    "version": "Pietro Maximoff",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Superhuman speed · Rapid movement.",
+    "stats": {
+      "strength": 46,
+      "speed": 96,
+      "magic": 0,
+      "combat": 60,
+      "technology": 13,
+      "intelligence": 56,
+      "power": 77
+    },
+    "abilities": [
+      "Superhuman speed",
+      "Rapid movement"
+    ],
+    "evidence": {
+      "title": "Avengers: Age of Ultron",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "typhoid-mary",
+    "characterId": "typhoid-mary",
+    "name": "Typhoid Mary",
+    "version": "Mary Walker",
+    "universe": "MCU · Marvel Television",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Combat experience · Covert operations.",
+    "stats": {
+      "strength": 28,
+      "speed": 32,
+      "magic": 0,
+      "combat": 85,
+      "technology": 33,
+      "intelligence": 62,
+      "power": 22
+    },
+    "abilities": [
+      "Combat experience",
+      "Covert operations"
+    ],
+    "evidence": {
+      "title": "Iron Fist",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "abomination",
+    "characterId": "abomination",
+    "name": "Abomination",
+    "version": "Emil Blonsky",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Legendary",
+    "description": "Gamma strength · Enhanced durability.",
+    "stats": {
+      "strength": 95,
+      "speed": 66,
+      "magic": 0,
+      "combat": 82,
+      "technology": 14,
+      "intelligence": 67,
+      "power": 93
+    },
+    "abilities": [
+      "Gamma strength",
+      "Enhanced durability"
+    ],
+    "evidence": {
+      "title": "The Incredible Hulk",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "she-hulk",
+    "characterId": "she-hulk",
+    "name": "She-Hulk",
+    "version": "Jennifer Walters",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Gamma strength · Durability.",
+    "stats": {
+      "strength": 92,
+      "speed": 61,
+      "magic": 0,
+      "combat": 62,
+      "technology": 18,
+      "intelligence": 82,
+      "power": 86
+    },
+    "abilities": [
+      "Gamma strength",
+      "Durability"
+    ],
+    "evidence": {
+      "title": "She-Hulk: Attorney at Law",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "titania",
+    "characterId": "titania",
+    "name": "Titania",
+    "version": "Superhuman influencer",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Superhuman strength · Durability.",
+    "stats": {
+      "strength": 80,
+      "speed": 43,
+      "magic": 0,
+      "combat": 49,
+      "technology": 14,
+      "intelligence": 50,
+      "power": 58
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Durability"
+    ],
+    "evidence": {
+      "title": "She-Hulk: Attorney at Law",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ghost",
+    "characterId": "ghost",
+    "name": "Ghost",
+    "version": "Ava Starr",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Quantum phasing · Infiltration.",
+    "stats": {
+      "strength": 56,
+      "speed": 65,
+      "magic": 0,
+      "combat": 80,
+      "technology": 63,
+      "intelligence": 73,
+      "power": 83
+    },
+    "abilities": [
+      "Quantum phasing",
+      "Infiltration"
+    ],
+    "evidence": {
+      "title": "Ant-Man and the Wasp",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "taskmaster",
+    "characterId": "taskmaster",
+    "name": "Taskmaster",
+    "version": "Antonia Dreykov",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Combat mimicry · Tactical equipment.",
+    "stats": {
+      "strength": 49,
+      "speed": 51,
+      "magic": 0,
+      "combat": 96,
+      "technology": 72,
+      "intelligence": 63,
+      "power": 56
+    },
+    "abilities": [
+      "Combat mimicry",
+      "Tactical equipment"
+    ],
+    "evidence": {
+      "title": "Black Widow",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "red-guardian",
+    "characterId": "red-guardian",
+    "name": "Red Guardian",
+    "version": "Alexei Shostakov",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Super-soldier strength · Shield combat.",
+    "stats": {
+      "strength": 71,
+      "speed": 48,
+      "magic": 0,
+      "combat": 80,
+      "technology": 24,
+      "intelligence": 49,
+      "power": 57
+    },
+    "abilities": [
+      "Super-soldier strength",
+      "Shield combat"
+    ],
+    "evidence": {
+      "title": "Black Widow",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "melina-vostokoff",
+    "characterId": "melina-vostokoff",
+    "name": "Melina Vostokoff",
+    "version": "Black Widow operative",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Espionage · Research.",
+    "stats": {
+      "strength": 23,
+      "speed": 24,
+      "magic": 0,
+      "combat": 81,
+      "technology": 77,
+      "intelligence": 85,
+      "power": 22
+    },
+    "abilities": [
+      "Espionage",
+      "Research"
+    ],
+    "evidence": {
+      "title": "Black Widow",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "u-s-agent",
+    "characterId": "u-s-agent",
+    "name": "U.S. Agent",
+    "version": "John Walker",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Super-soldier serum · Shield combat.",
+    "stats": {
+      "strength": 72,
+      "speed": 51,
+      "magic": 0,
+      "combat": 86,
+      "technology": 42,
+      "intelligence": 61,
+      "power": 55
+    },
+    "abilities": [
+      "Super-soldier serum",
+      "Shield combat"
+    ],
+    "evidence": {
+      "title": "The Falcon and the Winter Soldier",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "baron-zemo",
+    "characterId": "baron-zemo",
+    "name": "Baron Zemo",
+    "version": "Helmut Zemo",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Strategic manipulation · Military planning.",
+    "stats": {
+      "strength": 23,
+      "speed": 22,
+      "magic": 0,
+      "combat": 53,
+      "technology": 35,
+      "intelligence": 88,
+      "power": 11
+    },
+    "abilities": [
+      "Strategic manipulation",
+      "Military planning"
+    ],
+    "evidence": {
+      "title": "Captain America: Civil War",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "sharon-carter",
+    "characterId": "sharon-carter",
+    "name": "Sharon Carter",
+    "version": "Power Broker",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Espionage · Combat skill.",
+    "stats": {
+      "strength": 24,
+      "speed": 29,
+      "magic": 0,
+      "combat": 86,
+      "technology": 46,
+      "intelligence": 77,
+      "power": 22
+    },
+    "abilities": [
+      "Espionage",
+      "Combat skill"
+    ],
+    "evidence": {
+      "title": "The Falcon and the Winter Soldier",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "isaiah-bradley",
+    "characterId": "isaiah-bradley",
+    "name": "Isaiah Bradley",
+    "version": "Veteran super soldier",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Superhuman strength · Combat experience.",
+    "stats": {
+      "strength": 74,
+      "speed": 43,
+      "magic": 0,
+      "combat": 84,
+      "technology": 12,
+      "intelligence": 66,
+      "power": 55
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Combat experience"
+    ],
+    "evidence": {
+      "title": "The Falcon and the Winter Soldier",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "agatha-harkness",
+    "characterId": "agatha-harkness",
+    "name": "Agatha Harkness",
+    "version": "Witch",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Spellcasting · Energy absorption.",
+    "stats": {
+      "strength": 24,
+      "speed": 37,
+      "magic": 95,
+      "combat": 49,
+      "technology": 10,
+      "intelligence": 89,
+      "power": 93
+    },
+    "abilities": [
+      "Spellcasting",
+      "Energy absorption"
+    ],
+    "evidence": {
+      "title": "WandaVision",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "ancient-one",
+    "characterId": "ancient-one",
+    "name": "Ancient One",
+    "version": "Sorcerer Supreme",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Dimensional magic · Astral projection.",
+    "stats": {
+      "strength": 29,
+      "speed": 47,
+      "magic": 98,
+      "combat": 87,
+      "technology": 10,
+      "intelligence": 96,
+      "power": 96
+    },
+    "abilities": [
+      "Dimensional magic",
+      "Astral projection"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "karl-mordo",
+    "characterId": "karl-mordo",
+    "name": "Karl Mordo",
+    "version": "Master of the Mystic Arts",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Mystic artifacts · Spellcasting.",
+    "stats": {
+      "strength": 42,
+      "speed": 48,
+      "magic": 86,
+      "combat": 85,
+      "technology": 15,
+      "intelligence": 79,
+      "power": 81
+    },
+    "abilities": [
+      "Mystic artifacts",
+      "Spellcasting"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "kaecilius",
+    "characterId": "kaecilius",
+    "name": "Kaecilius",
+    "version": "Zealot sorcerer",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Dark Dimension magic · Mystic combat.",
+    "stats": {
+      "strength": 36,
+      "speed": 48,
+      "magic": 89,
+      "combat": 84,
+      "technology": 10,
+      "intelligence": 76,
+      "power": 86
+    },
+    "abilities": [
+      "Dark Dimension magic",
+      "Mystic combat"
+    ],
+    "evidence": {
+      "title": "Doctor Strange",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "green-goblin",
+    "characterId": "green-goblin",
+    "name": "Green Goblin",
+    "version": "Norman Osborn",
+    "universe": "MCU · Multiverse (Raimi)",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Enhanced strength · Goblin glider.",
+    "stats": {
+      "strength": 78,
+      "speed": 69,
+      "magic": 0,
+      "combat": 85,
+      "technology": 88,
+      "intelligence": 88,
+      "power": 85
+    },
+    "abilities": [
+      "Enhanced strength",
+      "Goblin glider"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "doctor-octopus",
+    "characterId": "doctor-octopus",
+    "name": "Doctor Octopus",
+    "version": "Otto Octavius",
+    "universe": "MCU · Multiverse (Raimi)",
+    "category": "Technology",
+    "rarity": "Epic",
+    "description": "Mechanical arms · Scientific expertise.",
+    "stats": {
+      "strength": 81,
+      "speed": 54,
+      "magic": 0,
+      "combat": 76,
+      "technology": 93,
+      "intelligence": 94,
+      "power": 82
+    },
+    "abilities": [
+      "Mechanical arms",
+      "Scientific expertise"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "electro",
+    "characterId": "electro",
+    "name": "Electro",
+    "version": "Max Dillon",
+    "universe": "MCU · Multiverse (Webb)",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Electricity manipulation · Energy movement.",
+    "stats": {
+      "strength": 43,
+      "speed": 89,
+      "magic": 0,
+      "combat": 48,
+      "technology": 44,
+      "intelligence": 66,
+      "power": 96
+    },
+    "abilities": [
+      "Electricity manipulation",
+      "Energy movement"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "sandman",
+    "characterId": "sandman",
+    "name": "Sandman",
+    "version": "Flint Marko",
+    "universe": "MCU · Multiverse (Raimi)",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Sand transformation · Size adaptation.",
+    "stats": {
+      "strength": 84,
+      "speed": 47,
+      "magic": 0,
+      "combat": 59,
+      "technology": 10,
+      "intelligence": 50,
+      "power": 91
+    },
+    "abilities": [
+      "Sand transformation",
+      "Size adaptation"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "lizard",
+    "characterId": "lizard",
+    "name": "Lizard",
+    "version": "Curt Connors",
+    "universe": "MCU · Multiverse (Webb)",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Reptilian strength · Regeneration.",
+    "stats": {
+      "strength": 87,
+      "speed": 59,
+      "magic": 0,
+      "combat": 78,
+      "technology": 68,
+      "intelligence": 88,
+      "power": 76
+    },
+    "abilities": [
+      "Reptilian strength",
+      "Regeneration"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "vulture",
+    "characterId": "vulture",
+    "name": "Vulture",
+    "version": "Adrian Toomes",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Rare",
+    "description": "Powered wings · Salvaged technology.",
+    "stats": {
+      "strength": 69,
+      "speed": 79,
+      "magic": 0,
+      "combat": 73,
+      "technology": 87,
+      "intelligence": 76,
+      "power": 74
+    },
+    "abilities": [
+      "Powered wings",
+      "Salvaged technology"
+    ],
+    "evidence": {
+      "title": "Spider-Man: Homecoming",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "mysterio",
+    "characterId": "mysterio",
+    "name": "Mysterio",
+    "version": "Quentin Beck",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Rare",
+    "description": "Holographic illusions · Drone-based deception.",
+    "stats": {
+      "strength": 22,
+      "speed": 23,
+      "magic": 0,
+      "combat": 48,
+      "technology": 95,
+      "intelligence": 88,
+      "power": 80
+    },
+    "abilities": [
+      "Holographic illusions",
+      "Drone-based deception"
+    ],
+    "evidence": {
+      "title": "Spider-Man: Far From Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "shocker",
+    "characterId": "shocker",
+    "name": "Shocker",
+    "version": "Herman Schultz",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Uncommon",
+    "description": "Shock gauntlet · Criminal combat.",
+    "stats": {
+      "strength": 45,
+      "speed": 30,
+      "magic": 0,
+      "combat": 54,
+      "technology": 62,
+      "intelligence": 48,
+      "power": 56
+    },
+    "abilities": [
+      "Shock gauntlet",
+      "Criminal combat"
+    ],
+    "evidence": {
+      "title": "Spider-Man: Homecoming",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "deadpool",
+    "characterId": "deadpool",
+    "name": "Deadpool",
+    "version": "Wade Wilson",
+    "universe": "MCU · Multiverse",
+    "category": "Mutant",
+    "rarity": "Epic",
+    "description": "Regeneration · Close-quarters combat.",
+    "stats": {
+      "strength": 68,
+      "speed": 58,
+      "magic": 0,
+      "combat": 93,
+      "technology": 25,
+      "intelligence": 57,
+      "power": 79
+    },
+    "abilities": [
+      "Regeneration",
+      "Close-quarters combat"
+    ],
+    "evidence": {
+      "title": "Deadpool & Wolverine",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "wolverine",
+    "characterId": "wolverine",
+    "name": "Wolverine",
+    "version": "Logan",
+    "universe": "MCU · Multiverse",
+    "category": "Mutant",
+    "rarity": "Legendary",
+    "description": "Healing factor · Adamantium claws.",
+    "stats": {
+      "strength": 83,
+      "speed": 65,
+      "magic": 0,
+      "combat": 97,
+      "technology": 15,
+      "intelligence": 68,
+      "power": 87
+    },
+    "abilities": [
+      "Healing factor",
+      "Adamantium claws"
+    ],
+    "evidence": {
+      "title": "Deadpool & Wolverine",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "captain-carter",
+    "characterId": "captain-carter",
+    "name": "Captain Carter",
+    "version": "Peggy Carter",
+    "universe": "MCU · What If…? (animated)",
+    "category": "Enhanced",
+    "rarity": "Rare",
+    "description": "Super-soldier strength · Shield combat.",
+    "stats": {
+      "strength": 72,
+      "speed": 58,
+      "magic": 0,
+      "combat": 94,
+      "technology": 32,
+      "intelligence": 79,
+      "power": 54
+    },
+    "abilities": [
+      "Super-soldier strength",
+      "Shield combat"
+    ],
+    "evidence": {
+      "title": "What If…?",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ned-leeds",
+    "characterId": "ned-leeds",
+    "name": "Ned Leeds",
+    "version": "Peter Parker's friend",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Portal creation · Technical aptitude.",
+    "stats": {
+      "strength": 16,
+      "speed": 17,
+      "magic": 41,
+      "combat": 12,
+      "technology": 70,
+      "intelligence": 76,
+      "power": 42
+    },
+    "abilities": [
+      "Portal creation",
+      "Technical aptitude"
+    ],
+    "evidence": {
+      "title": "Spider-Man: No Way Home",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "america-chavez",
+    "characterId": "america-chavez",
+    "name": "America Chavez",
+    "version": "Multiverse traveler",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Multiversal portals · Enhanced strength.",
+    "stats": {
+      "strength": 72,
+      "speed": 65,
+      "magic": 0,
+      "combat": 45,
+      "technology": 10,
+      "intelligence": 58,
+      "power": 96
+    },
+    "abilities": [
+      "Multiversal portals",
+      "Enhanced strength"
+    ],
+    "evidence": {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "professor-x",
+    "characterId": "professor-x",
+    "name": "Professor X",
+    "version": "Charles Xavier (Illuminati)",
+    "universe": "MCU · Earth-838",
+    "category": "Mutant",
+    "rarity": "Legendary",
+    "description": "Telepathy · Mental perception.",
+    "stats": {
+      "strength": 12,
+      "speed": 12,
+      "magic": 0,
+      "combat": 26,
+      "technology": 36,
+      "intelligence": 97,
+      "power": 94
+    },
+    "abilities": [
+      "Telepathy",
+      "Mental perception"
+    ],
+    "evidence": {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "black-bolt",
+    "characterId": "black-bolt",
+    "name": "Black Bolt",
+    "version": "Blackagar Boltagon (Illuminati)",
+    "universe": "MCU · Earth-838",
+    "category": "Enhanced",
+    "rarity": "Legendary",
+    "description": "Destructive voice · Inhuman physiology.",
+    "stats": {
+      "strength": 76,
+      "speed": 48,
+      "magic": 0,
+      "combat": 57,
+      "technology": 24,
+      "intelligence": 69,
+      "power": 97
+    },
+    "abilities": [
+      "Destructive voice",
+      "Inhuman physiology"
+    ],
+    "evidence": {
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "moon-knight",
+    "characterId": "moon-knight",
+    "name": "Moon Knight",
+    "version": "Marc Spector",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Mystic armor · Combat mastery.",
+    "stats": {
+      "strength": 72,
+      "speed": 59,
+      "magic": 44,
+      "combat": 94,
+      "technology": 22,
+      "intelligence": 71,
+      "power": 84
+    },
+    "abilities": [
+      "Mystic armor",
+      "Combat mastery"
+    ],
+    "evidence": {
+      "title": "Moon Knight",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "scarlet-scarab",
+    "characterId": "scarlet-scarab",
+    "name": "Scarlet Scarab",
+    "version": "Layla El-Faouly",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Epic",
+    "description": "Winged armor · Mystic empowerment.",
+    "stats": {
+      "strength": 67,
+      "speed": 76,
+      "magic": 40,
+      "combat": 88,
+      "technology": 24,
+      "intelligence": 74,
+      "power": 82
+    },
+    "abilities": [
+      "Winged armor",
+      "Mystic empowerment"
+    ],
+    "evidence": {
+      "title": "Moon Knight",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "khonshu",
+    "characterId": "khonshu",
+    "name": "Khonshu",
+    "version": "Egyptian moon god",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Divine empowerment · Celestial manipulation.",
+    "stats": {
+      "strength": 80,
+      "speed": 64,
+      "magic": 95,
+      "combat": 63,
+      "technology": 12,
+      "intelligence": 85,
+      "power": 95
+    },
+    "abilities": [
+      "Divine empowerment",
+      "Celestial manipulation"
+    ],
+    "evidence": {
+      "title": "Moon Knight",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "arthur-harrow",
+    "characterId": "arthur-harrow",
+    "name": "Arthur Harrow",
+    "version": "Avatar of Ammit",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Rare",
+    "description": "Mystic judgment · Ammit's magic.",
+    "stats": {
+      "strength": 39,
+      "speed": 31,
+      "magic": 82,
+      "combat": 61,
+      "technology": 10,
+      "intelligence": 82,
+      "power": 81
+    },
+    "abilities": [
+      "Mystic judgment",
+      "Ammit's magic"
+    ],
+    "evidence": {
+      "title": "Moon Knight",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "ammit",
+    "characterId": "ammit",
+    "name": "Ammit",
+    "version": "Egyptian goddess",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Legendary",
+    "description": "Divine judgment · Giant form.",
+    "stats": {
+      "strength": 93,
+      "speed": 55,
+      "magic": 93,
+      "combat": 78,
+      "technology": 0,
+      "intelligence": 79,
+      "power": 96
+    },
+    "abilities": [
+      "Divine judgment",
+      "Giant form"
+    ],
+    "evidence": {
+      "title": "Moon Knight",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "kang-the-conqueror",
+    "characterId": "kang-the-conqueror",
+    "name": "Kang the Conqueror",
+    "version": "Exiled conqueror",
+    "universe": "MCU",
+    "category": "Technology",
+    "rarity": "Legendary",
+    "description": "Advanced suit · Energy projection.",
+    "stats": {
+      "strength": 73,
+      "speed": 63,
+      "magic": 0,
+      "combat": 85,
+      "technology": 99,
+      "intelligence": 96,
+      "power": 97
+    },
+    "abilities": [
+      "Advanced suit",
+      "Energy projection"
+    ],
+    "evidence": {
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#e6b956"
+  },
+  {
+    "id": "mobius-m-mobius",
+    "characterId": "mobius-m-mobius",
+    "name": "Mobius M. Mobius",
+    "version": "TVA analyst",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Common",
+    "description": "Timeline investigation · TVA knowledge.",
+    "stats": {
+      "strength": 21,
+      "speed": 22,
+      "magic": 0,
+      "combat": 29,
+      "technology": 75,
+      "intelligence": 84,
+      "power": 12
+    },
+    "abilities": [
+      "Timeline investigation",
+      "TVA knowledge"
+    ],
+    "evidence": {
+      "title": "Loki",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#aab4c6"
+  },
+  {
+    "id": "hunter-b-15",
+    "characterId": "hunter-b-15",
+    "name": "Hunter B-15",
+    "version": "TVA hunter",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "TVA equipment · Field operations.",
+    "stats": {
+      "strength": 29,
+      "speed": 31,
+      "magic": 0,
+      "combat": 76,
+      "technology": 66,
+      "intelligence": 72,
+      "power": 33
+    },
+    "abilities": [
+      "TVA equipment",
+      "Field operations"
+    ],
+    "evidence": {
+      "title": "Loki",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "miss-minutes",
+    "characterId": "miss-minutes",
+    "name": "Miss Minutes",
+    "version": "TVA AI",
+    "universe": "MCU",
+    "category": "Synthetic",
+    "rarity": "Rare",
+    "description": "Artificial intelligence · Information control.",
+    "stats": {
+      "strength": 0,
+      "speed": 32,
+      "magic": 0,
+      "combat": 8,
+      "technology": 95,
+      "intelligence": 94,
+      "power": 44
+    },
+    "abilities": [
+      "Artificial intelligence",
+      "Information control"
+    ],
+    "evidence": {
+      "title": "Loki",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "alioth",
+    "characterId": "alioth",
+    "name": "Alioth",
+    "version": "Guardian of the Void",
+    "universe": "MCU",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Matter consumption · Cloud-like manifestation.",
+    "stats": {
+      "strength": 98,
+      "speed": 67,
+      "magic": 0,
+      "combat": 53,
+      "technology": 0,
+      "intelligence": 40,
+      "power": 100
+    },
+    "abilities": [
+      "Matter consumption",
+      "Cloud-like manifestation"
+    ],
+    "evidence": {
+      "title": "Loki",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
+  },
+  {
+    "id": "ravonna-renslayer",
+    "characterId": "ravonna-renslayer",
+    "name": "Ravonna Renslayer",
+    "version": "TVA judge",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "TVA authority · Field combat.",
+    "stats": {
+      "strength": 27,
+      "speed": 29,
+      "magic": 0,
+      "combat": 72,
+      "technology": 67,
+      "intelligence": 81,
+      "power": 29
+    },
+    "abilities": [
+      "TVA authority",
+      "Field combat"
+    ],
+    "evidence": {
+      "title": "Loki",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "werewolf-by-night",
+    "characterId": "werewolf-by-night",
+    "name": "Werewolf by Night",
+    "version": "Jack Russell",
+    "universe": "MCU",
+    "category": "Mystic",
+    "rarity": "Rare",
+    "description": "Werewolf transformation · Enhanced senses.",
+    "stats": {
+      "strength": 80,
+      "speed": 68,
+      "magic": 15,
+      "combat": 74,
+      "technology": 8,
+      "intelligence": 60,
+      "power": 77
+    },
+    "abilities": [
+      "Werewolf transformation",
+      "Enhanced senses"
+    ],
+    "evidence": {
+      "title": "Werewolf by Night",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#5498ff"
+  },
+  {
+    "id": "elsa-bloodstone",
+    "characterId": "elsa-bloodstone",
+    "name": "Elsa Bloodstone",
+    "version": "Monster hunter",
+    "universe": "MCU",
+    "category": "Human",
+    "rarity": "Uncommon",
+    "description": "Monster hunting · Combat skill.",
+    "stats": {
+      "strength": 30,
+      "speed": 34,
+      "magic": 16,
+      "combat": 91,
+      "technology": 29,
+      "intelligence": 66,
+      "power": 42
+    },
+    "abilities": [
+      "Monster hunting",
+      "Combat skill"
+    ],
+    "evidence": {
+      "title": "Werewolf by Night",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#45d68c"
+  },
+  {
+    "id": "man-thing",
+    "characterId": "man-thing",
+    "name": "Man-Thing",
+    "version": "Ted",
+    "universe": "MCU",
+    "category": "Enhanced",
+    "rarity": "Epic",
+    "description": "Superhuman strength · Burning touch.",
+    "stats": {
+      "strength": 92,
+      "speed": 40,
+      "magic": 0,
+      "combat": 65,
+      "technology": 0,
+      "intelligence": 48,
+      "power": 87
+    },
+    "abilities": [
+      "Superhuman strength",
+      "Burning touch"
+    ],
+    "evidence": {
+      "title": "Werewolf by Night",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#ac73ff"
+  },
+  {
+    "id": "the-watcher",
+    "characterId": "the-watcher",
+    "name": "The Watcher",
+    "version": "Uatu",
+    "universe": "MCU · What If…? (animated)",
+    "category": "Cosmic",
+    "rarity": "Mythic",
+    "description": "Multiversal observation · Cosmic energy.",
+    "stats": {
+      "strength": 96,
+      "speed": 91,
+      "magic": 0,
+      "combat": 85,
+      "technology": 38,
+      "intelligence": 100,
+      "power": 100
+    },
+    "abilities": [
+      "Multiversal observation",
+      "Cosmic energy"
+    ],
+    "evidence": {
+      "title": "What If…?",
+      "notes": "Screen portrayal reference; numerical ratings and individual feat interpretation are unverified fan estimates for gameplay."
+    },
+    "themeColor": "#fe82b9"
   }
 ]
